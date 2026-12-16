@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#6FA8A0">
+  <meta name="description" content="移动端德语单词背诵与自测，支持添加到手机桌面。">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="德语卡片">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="./icons/icon-512.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>德语小卡片 · Deutsch Lernen</title>
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">D</div>
+        <div>
+          <h1 class="brand-title">德语小卡片</h1>
+          <p class="brand-sub">Deutsch · 每天一点点</p>
+        </div>
+      </div>
+      <button id="installBtn" class="install-btn" type="button" hidden>安装</button>
+    </header>
+
+    <main class="main">
+      <!-- 背诵 -->
+      <section id="page-recite" class="page active" aria-label="背诵">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">RECITE</p>
+            <h2>单词背诵</h2>
+          </div>
+          <span class="badge" id="reciteBadge">0 / 0</span>
+        </div>
+
+        <div class="segmented" id="reciteCategories" role="tablist" aria-label="背诵分类"></div>
+
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="reciteProgress"></div>
+        </div>
+
+        <article class="card recite-card" id="reciteCard">
+          <div class="card-top">
+            <span class="tag" id="reciteCategoryTag">基础词汇</span>
+            <button class="icon-btn" id="speakBtn" type="button" aria-label="朗读单词" title="朗读单词">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+            </button>
+          </div>
+          <div class="word-block">
+            <h3 id="reciteWord">—</h3>
+            <p class="ipa" id="reciteIpa">—</p>
+          </div>
+          <div class="meaning-block">
+            <span class="meaning-label">中文释义</span>
+            <p id="reciteMeaning">—</p>
+          </div>
+          <p class="tip-line" id="reciteTip"></p>
+          <p class="swipe-hint">← 左右滑动切换 →</p>
+        </article>
+
+        <div class="recite-actions">
+          <button class="btn btn-ghost" id="prevBtn" type="button">← 上一个</button>
+          <button class="btn btn-primary" id="memorizeBtn" type="button">○ 已记住</button>
+          <button class="btn btn-ghost" id="nextBtn" type="button">下一个 →</button>
+        </div>
+        <p class="counter" id="reciteCounter">第 1 / 1 个</p>
+      </section>
+
+      <!-- 自测 -->
+      <section id="page-quiz" class="page" aria-label="自测">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">QUIZ</p>
+            <h2>单词自测</h2>
+          </div>
+          <span class="badge" id="quizBadge">0 / 0</span>
+        </div>
+
+        <div class="segmented" id="quizCategories" role="tablist" aria-label="自测分类"></div>
+
+        <article class="card quiz-card">
+          <div class="card-top">
+            <span class="tag" id="quizCategoryTag">随机出题</span>
+            <button class="icon-btn" id="quizSpeakBtn" type="button" aria-label="朗读单词" title="朗读单词">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+            </button>
+          </div>
+          <p class="quiz-prompt">这个德语单词是什么意思？</p>
+          <h3 id="quizWord">—</h3>
+          <p class="ipa" id="quizIpa">—</p>
+
+          <label class="input-label" for="quizInput">中文意思</label>
+          <input id="quizInput" class="text-input" type="text" autocomplete="off" autocapitalize="off"
+                 spellcheck="false" enterkeyhint="go" placeholder="输入中文释义…">
+
+          <div class="quiz-actions">
+            <button class="btn btn-soft" id="hintBtn" type="button">提示</button>
+            <button class="btn btn-primary" id="submitBtn" type="button">提交答案</button>
+          </div>
+          <p id="quizHint" class="hint-line" hidden></p>
+
+          <div id="quizFeedback" class="feedback" hidden>
+            <p class="feedback-title" id="feedbackTitle"></p>
+            <p class="feedback-answer" id="feedbackAnswer"></p>
+            <p class="feedback-tip" id="feedbackTip"></p>
+          </div>
+        </article>
+
+        <div class="quiz-stats">
+          <div><span id="statCorrect">0</span><small>答对</small></div>
+          <div><span id="statTotal">0</span><small>已答</small></div>
+          <div><span id="statRate">0%</span><small>正确率</small></div>
+        </div>
+        <button class="btn btn-block" id="nextQuizBtn" type="button" hidden>下一题 →</button>
+        <button class="text-btn" id="resetQuizBtn" type="button">重置本次统计</button>
+      </section>
+
+      <!-- 词库 -->
+      <section id="page-bank" class="page" aria-label="词库">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">VOCAB</p>
+            <h2>分类词库</h2>
+          </div>
+          <span class="badge" id="bankBadge">0 词</span>
+        </div>
+
+        <div class="segmented" id="bankCategories" role="tablist" aria-label="词库分类"></div>
+
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="bankSearch" class="search-input" type="search" placeholder="搜索德语或中文…" autocomplete="off">
+        </div>
+
+        <div id="bankList" class="word-list"></div>
+        <p id="bankEmpty" class="empty-state" hidden>没有找到匹配的单词</p>
+
+        <div class="note-card">
+          <strong>想增删单词？</strong>
+          <p>打开 <code>data.js</code>，在对应分类的 <code>words</code> 数组里加一行或删一行即可，刷新页面就能生效。</p>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="主导航">
+      <button class="nav-item active" type="button" data-page="recite" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <span>背诵</span>
+      </button>
+      <button class="nav-item" type="button" data-page="quiz">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        <span>自测</span>
+      </button>
+      <button class="nav-item" type="button" data-page="bank">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/></svg>
+        <span>词库</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

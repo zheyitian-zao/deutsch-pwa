@@ -1,7 +1,7 @@
 /* 德语小卡片 · Service Worker
  * 修改代码后，把下面的版本号 +1（例如 v2），重新部署即可让用户拿到新版本。
  */
-const CACHE_VERSION = 'deutsch-lern-v1';
+const CACHE_VERSION = 'deutsch-lern-v7';
 const CACHE_NAME = 'deutsch-lern-' + CACHE_VERSION;
 const INDEX_URL = new URL('./index.html', self.location.href).href;
 

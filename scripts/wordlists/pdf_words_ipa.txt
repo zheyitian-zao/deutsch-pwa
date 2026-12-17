@@ -1,0 +1,1414 @@
+# 由 PDF 词汇表补全近似 IPA 生成；字段：德语<Tab>中文<Tab>IPA
+Abkürzungen	缩写	/ʔaːbkyːʁzʊŋen/
+ca. = circa.	大约	/kɪʁca/
+d.h. = das heißt	即	/daːs ha͡ɪst/
+ICE = der Intercityexpress[zug] , -s	城际特快列车	/deːɐ̯ ɪntɛʁcɪtyekspʁɛːs/
+Lkw, -s = der Lastkraftwagen, -	货车	/deːɐ̯ laːstkʁaːftvaːɡən/
+PC, -s = der Personalcomputer, -	个人电脑	/deːɐ̯ pɛʁsɔnaːlcɔmpʊtɐ̯/
+SMS	短信	/sms/
+usw. = und so weiter.	等等	/ʊnt zoː va͡ɪtɐ̯/
+WC, -s = das Wasserklosett, -s	厕所；卫生间	/daːs vaːsɛʁklɔset/
+z. B. = zum Beispiel.	例如	/zʊm ba͡ɪspiːl/
+Familienmitglieder	家庭成员	/faːmɪliːnmɪtkliːdeːɐ̯/
+der Bruder, ¨-	兄弟	/deːɐ̯ bʁʊdeːɐ̯/
+der Cousin, -s	表兄弟	/deːɐ̯ koʊsɪn/
+die Cousine, -n	表姊妹	/diː koʊsɪnə/
+die Eltern (Pl.)	父母	/diː eltɛʁn/
+der Enkel,-	孙子	/deːɐ̯ enkel/
+die Enkelin, -nen	孙女	/diː enkelɪn/
+die Geschwister (Pl.)	兄弟姐妹	/diː ɡeʃvɪstɐ̯/
+die Großeltern (Pl.)	祖父母	/diː ɡʁoseltɛʁn/
+die Großmutter, ¨- (Oma)	祖母	/diː ɡʁosmʊtɐ̯/
+der Großvater, ¨- (Opa)	祖父	/deːɐ̯ ɡʁosfaːtɐ̯/
+das Kind, -er	孩子	/daːs kɪnt/
+die Mutter, ¨- (Mama)	母亲	/diː mʊtɐ̯/
+der Onkel, -	叔叔	/deːɐ̯ ɔnkel/
+die Schwester, -n	姊妹	/diː ʃvestɐ̯/
+der Sohn, ¨-e	儿子	/deːɐ̯ zoːn/
+die Tante, -n	姑母	/diː taːntə/
+die Tochter, ¨-	女儿	/diː tɔχtɐ̯/
+der Vater, ¨- (Papa)	父亲	/deːɐ̯ faːtɐ̯/
+der/die Verwandte, -n	亲戚	/deːɐ̯/
+Anweisungssprache zur Prüfung	考试指示用语	/ʔaːnva͡ɪsʊŋspʁaːχə zʊɐ̯ pʁyːfʊnkʰ/
+der Antwortbogen, -	答题纸	/deːɐ̯ ʔaːntvɔʁtbɔɡən/
+die Aufgabe, -n	任务	/diː ʔa͡ʊfɡaːbə/
+das Beispiel, -e	例子	/daːs ba͡ɪspiːl/
+die Durchsage, -n	告示	/diː dʊʁχsaːɡə/
+die Lösung, -en	答案	/diː løːsʊnkʰ/
+markieren	标记	/maːʁkiɛʁən/
+der Prüfer, - / die Prüferin, -nen	考官	/deːɐ̯ pʁyːfɐ̯/
+die Prüfung, -en	考试	/diː pʁyːfʊnkʰ/
+der Punkt, -e	分值	/deːɐ̯ pʊnkt/
+der Teil, -e	部分	/deːɐ̯ ta͡ɪl/
+der Test, -s	测试	/deːɐ̯ test/
+der Text, -e	文本	/deːɐ̯ tekst/
+das Wörterbuch, ¨-er	字典	/daːs vøːʁtɛʁbʊχ/
+Familienstand	婚姻状况	/faːmɪliːnstaːnt/
+ledig	单身的	/ledɪç/
+verheiratet	已婚的	/fɛʁha͡ɪʁaːtet/
+getrennt / geschieden	分离的/离婚的	/ɡetʁɛːnt/
+Farben	颜色	/faːʁbən/
+blau	蓝色的	/bla͡ʊ/
+braun	棕色的	/bʁa͡ʊn/
+gelb	黄色的	/ɡelpʰ/
+grau	灰色的	/ɡʁa͡ʊ/
+grün	绿色的	/ɡʁyːn/
+lila	紫色的	/lɪla/
+orange	橙色的	/ɔʁaːŋe/
+rosa	粉红的	/ʁɔsa/
+rot	红色的	/ʁɔt/
+schwarz	黑色的	/ʃvaːʁz/
+weiß	白色的	/va͡ɪs/
+Berufe	职业	/bɛʁʊfə/
+der/die Angestellte, -	职员	/deːɐ̯/
+der Arzt, ¨-e / die Ärztin, -nen	医生	/deːɐ̯ ʔaːʁzt/
+der/die Auszubildende, -	实习生	/deːɐ̯/
+der Autor, -en / die Autorin, -nen	作者	/deːɐ̯ ʔa͡ʊtɔɐ̯/
+der Babysitter,-	保姆	/deːɐ̯ baːbɪsɪtɐ̯/
+der Bäcker, - / die Bäckerin, -nen	面包师	/deːɐ̯ bɛːkɐ̯/
+der Doktor, -en / die Doktorin, -nen	博士	/deːɐ̯ dɔktɔɐ̯/
+der Fahrer, -; die Fahrerin, -nen	司机	/deːɐ̯ faːʁɛːɐ̯/
+der Friseur, -e / die Friseurin, -nen	理发师	/deːɐ̯ fʁɪsɔʏ̯ʁ/
+der Handwerker, - / die Handwerkerin, -nen	手艺人	/deːɐ̯ haːndvɛʁkɐ̯/
+der Hausmann, ¨-er / die Hausfrau, -en	家庭主夫/妇	/deːɐ̯ ha͡ʊsmaːn/
+der Journalist, -en / die Journalistin, -nen	记者	/deːɐ̯ joʊʁnaːlɪst/
+der Kaufmann, Kaufleute / die Kauffrau, -en	商人	/deːɐ̯ ka͡ʊfmaːn/
+der Kellner, - / die Kellnerin, -nen	服务生	/deːɐ̯ kelnɐ̯/
+der Koch, ¨-e / die Köchin, -nen	厨师	/deːɐ̯ kɔχ/
+der Krankenpfleger, - / die Krankenschwester, -n	护士	/deːɐ̯ kʁaːnkenpfleɡɐ̯/
+der Künstler, - / die Künstlerin, -nen	艺术家	/deːɐ̯ kyːnstlɐ̯/
+der Lehrer, - / die Lehrerin, -nen	教师	/deːɐ̯ lɛːʁɛːɐ̯/
+der Mechaniker, - / die Mechanikerin, -nen	机械师	/deːɐ̯ meçaːnɪkɐ̯/
+das Model, -s, -le	模特	/daːs mɔdel/
+der Musiker, - / die Musikerin, -nen	音乐家	/deːɐ̯ mʊsɪkɐ̯/
+der Polizist, -en / die Polizistin, -nen	政客	/deːɐ̯ pɔlɪzɪst/
+der Rentner, - / die Rentnerin, -nen	领养老金者，退休者	/deːɐ̯ ʁɛːntnɐ̯/
+der Sänger, - / die Sängerin, -nen	歌手	/deːɐ̯ zɛːŋɐ̯/
+der Schauspieler, - / die Schauspielerin, -nen	演员	/deːɐ̯ ʃa͡ʊspiːlɐ̯/
+der Techniker, - / die Technikerin, -nen	技术人员	/deːɐ̯ teçnɪkɐ̯/
+der Verkäufer, - / die Verkäuferin, -nen	售货员	/deːɐ̯ fɛʁkɔ͡ʏfɐ̯/
+Himmelsrichtungen	方向	/hɪmelsʁɪçtʊŋen/
+der Norden, -s	北方	/deːɐ̯ nɔʁdən/
+der Süden, -s	南方	/deːɐ̯ zyːdən/
+der Osten, -s	东方	/deːɐ̯ ɔstən/
+der Westen, -s	西方	/deːɐ̯ vestən/
+Länder und Nationalitäten	国家和民族	/lɛːndeːɐ̯ ʊnt naːtiɔnaːlɪtɛːtən/
+Deutschland	德国	/dɔʏ̯tʃlaːnt/
+der/die Deutsche, -n	德国人	/deːɐ̯/
+deutsch	德国(人)的；德语的	/dɔʏ̯tʃ/
+auf Deutsch	用德语	/ʔa͡ʊf dɔʏ̯tʃ/
+Österreich	奥地利	/øːstɛʁʁa͡ɪç/
+der Österreicher, - / die Österreicherin, -nen	奥地利人	/deːɐ̯ øːstɛʁʁa͡ɪçɐ̯/
+österreichisch	奥地利(人)的	/øːstɛʁʁa͡ɪçɪʃ/
+die Schweiz	瑞士	/diː ʃva͡ɪz/
+der Schweizer, - / die Schweizerin, -nen	瑞士人	/deːɐ̯ ʃva͡ɪzɐ̯/
+schweizerisch	瑞士(人)的	/ʃva͡ɪzɛʁɪʃ/
+Luxemburg	卢森堡	/lʊksembʊʁkʰ/
+der Luxemburger, - / die Luxemburgerin, - nen	卢森堡人	/deːɐ̯ lʊksembʊʁɡɐ̯/
+luxemburgisch	卢森堡(人)的	/lʊksembʊʁɡɪʃ/
+Europa	欧洲	/ɔʏ̯ʁɔpa/
+der Europäer, - / die Europäerin, -nen	欧洲人	/deːɐ̯ ɔʏ̯ʁɔpɛːɐ̯/
+europäisch	欧洲(人)的	/ɔʏ̯ʁɔpɛːɪʃ/
+Schule und Schulfächer	学校和学校科目	/ʃʊlə ʊnt ʃʊlfɛːçɐ̯/
+das Abitur (Sg.)	高中毕业考试	/daːs ʔaːbɪtʊɐ̯/
+der Direktor, -en	主任	/deːɐ̯ dɪʁɛːktɔɐ̯/
+die Hausaufgabe, -n	家庭作业	/diː ha͡ʊsa͡ʊfɡaːbə/
+die Klasse, -n	班级	/diː klaːsə/
+die Klassenfahrt, -en	班级旅行	/diː klaːsenfaːʁt/
+das Sekretariat, -e	秘书处	/daːs zekʁɛːtaːʁiaːt/
+der Stundenplan, ¨-e	时间表	/deːɐ̯ ʃtʊndenplaːn/
+die Biologie, -	生物学	/diː biɔlɔɡiː/
+die Chemie, -	化学	/diː çemiː/
+das Deutsch, -	德语	/daːs dɔʏ̯tʃ/
+das Englisch, -	英语	/daːs enklɪʃ/
+das Französisch, -	法语	/daːs fʁaːnzøːsɪʃ/
+die Geografie, -	地理	/diː ɡeɔɡʁaːfiː/
+die Geschichte, -n	历史	/diː ɡeʃɪçtə/
+die Kunst, -	艺术	/diː kʊnst/
+das Latein, -s	拉丁语	/daːs laːta͡ɪn/
+die Mathematik, -	数学	/diː maːthemaːtɪk/
+die Musik, -en	音乐	/diː mʊsɪk/
+die Physik, -	物理	/diː fɪsɪk/
+die Religion, -en	宗教	/diː ʁɛːlɪɡiɔn/
+die Sozialkunde, -	社会科学	/diː zɔziaːlkʊndə/
+der Sport, -e	体育	/deːɐ̯ ʃpɔʁt/
+Währungen und Maße	货币和计量	/vɛːhʁʊŋen ʊnt masə/
+1 Euro = 100 Cent        1	欧元=100分	/100 kent/
+1 Franke = 100 Rappen        1	瑞士法郎=100分	/100 ʁaːpən/
+1 m          1	米	/1 m/
+1,50 m = ein Meter fünfzig        1.5	米	/a͡ɪn metɐ̯ fyːnfzɪç/
+1 cm          1	厘米	/1 cm/
+2 km          2	千米	/2 km/
+1 %	百分之一	/1 %/
+1 l          1	升	/1 l/
+1 g / 1 kg = ein Gramm / ein Kilogramm 10 Grad Celsius	一克/一千克	/a͡ɪn ɡʁaːm/
+Zeitangaben	时间表达	/za͡ɪtaːŋaːbən/
+Datum	日期	/daːtʊm/
+1848   = achtzehnhundertachtundvierzig   1848	年	/ʔaɐχt͡sɛːnhʊndɛʁtaːχtʊndfiɛʁzɪç/
+Heute ist der 20.2.2012  = der zwanzigste zweite (Februar) zweitausendzwölf  2012	年 2月 20日	/deːɐ̯ zvaːnzɪɡstə zva͡ɪtə zva͡ɪta͡ʊsendzvøːlf/
+Berlin, 14.3.2013 = vierzehnter dritter zweitausenddreizehn  2013	年 3月 14日	/fiɛʁzɛːntɐ̯ dʁɪtɐ̯ zva͡ɪta͡ʊsendʁa͡ɪzɛːn/
+Feiertage	节日	/fa͡ɪɛʁtaːɡə/
+der Karneval, -e/-s	狂欢节	/deːɐ̯ kaːʁnefaːl/
+das Ostern, -	复活节	/daːs ɔstɛʁn/
+das Weihnachten, -	圣诞节	/daːs va͡ɪhnaːχtən/
+das Neujahr, -e	新年	/daːs nɔʏ̯jaːɐ̯/
+der Silvester, -	除夕	/deːɐ̯ zɪlfestɐ̯/
+Jahreszeiten	季节	/jaːʁɛːsza͡ɪtən/
+der Frühling -e / das Frühjahr, -e	春天	/deːɐ̯ fʁyːlɪnkʰ -eː/
+der Sommer, -	夏天	/deːɐ̯ zɔmɐ̯/
+der Herbst, -e	秋天	/deːɐ̯ hɛʁbst/
+der Winter, -	冬天	/deːɐ̯ vɪntɐ̯/
+Monate	月份	/mɔnaːtə/
+der Januar, -e	一月	/deːɐ̯ jaːnʊaːɐ̯/
+der Februar, -e	二月	/deːɐ̯ febʁʊaːɐ̯/
+der März, -e	三月	/deːɐ̯ mɛːʁz/
+der April, -e	四月	/deːɐ̯ ʔaːpʁɪl/
+der Mai, -e	五月	/deːɐ̯ maɪ/
+der Juni, -s	六月	/deːɐ̯ jʊni/
+der Juli, -s	七月	/deːɐ̯ jʊli/
+der August, -e	八月	/deːɐ̯ ʔa͡ʊɡʊst/
+der September, -	九月	/deːɐ̯ zeptembɐ̯/
+der Oktober, -	十月	/deːɐ̯ ɔktɔbɐ̯/
+der November, -	十一月	/deːɐ̯ nɔfembɐ̯/
+der Dezember, -	十二月	/deːɐ̯ dezembɐ̯/
+Tageszeiten	一天中的时间	/taːɡesza͡ɪtən/
+der Tag, -e	白天；一天	/deːɐ̯ taːkʰ/
+der Morgen, -	明天	/deːɐ̯ mɔʁɡən/
+der Vormittag, -e	上午	/deːɐ̯ fɔʁmɪtaːkʰ/
+der Mittag, -e	中午	/deːɐ̯ mɪtaːkʰ/
+der Nachmittag, -e	下午	/deːɐ̯ naːχmɪtaːkʰ/
+der Abend, -e	晚间；黄昏	/deːɐ̯ ʔaːbent/
+die Nacht, ¨ –e	夜晚	/diː naːχt/
+die Mitternacht, ¨ –e	午夜	/diː mɪtɛʁnaːχt/
+täglich, tagsüber	每天	/tɛːklɪç/
+morgens, am Morgen	在早上	/mɔʁɡens/
+vormittags, am Vormittag	在中午	/fɔʁmɪtaːɡs/
+mittags, am Mittag	在中午	/mɪtaːɡs/
+nachmittags, am Nachmittag	在下午	/naːχmɪtaːɡs/
+abends, am Abend	在晚间	/ʔaːbends/
+nachts, in der Nacht	在夜晚	/naːχts/
+um Mitternacht	在午夜	/ʊm mɪtɛʁnaːχt/
+Uhrzeit	钟点	/ʊʁza͡ɪt/
+07.03  = sieben Uhr drei	七时零三分	/ziːbən ʊʁ dʁa͡ɪ/
+3.15 = drei Uhr fünfzehn	三时十五分	/dʁa͡ɪ ʊʁ fyːnfzɛːn/
+15.30  = fünfzehn Uhr dreißig / halb vier	十五时三十分	/fyːnfzɛːn ʊʁ dʁa͡ɪsɪç/
+24.00 = vierundzwanzig Uhr	二十四时整	/fiɛʁʊndzvaːnzɪç ʊʁ/
+13.00   = dreizehn Uhr / ein Uhr	十三时整	/dʁa͡ɪzɛːn ʊʁ/
+11.30   = halb zwölf	十一时三十分	/haːlpʰ zvøːlf/
+14.05  = vierzehn Uhr fünf / fünf nach zwei	十四时零五分	/fiɛʁzɛːn ʊʁ fyːnf/
+14.55   = vierzehn Uhr fünfundfünfzig / fünf vor drei	十四时五十五分	/fiɛʁzɛːn ʊʁ fyːnfʊndfyːnfzɪç/
+10.15  = viertel nach zehn	十时十五分	/fiɛʁtel naːχ zɛːn/
+6.45 = viertel vor sieben	六时四十五分	/fiɛʁtel fɔɐ̯ ziːbən/
+20.40  = zwanzig Uhr vierzig / zwanzig vor neun	二十时四十分	/zvaːnzɪç ʊʁ fiɛʁzɪç/
+Wochentage	一周中的时间	/vɔχentaːɡə/
+am Wochenende	在周末	/ʔaːm vɔχenendə/
+montags, am Montag	在星期一	/mɔntaːɡs/
+dienstags, am Dienstag	在星期二	/diːnstaːɡs/
+mittwochs, am Mittwoch	在星期三	/mɪtvɔχs/
+donnerstags, am Donnerstag	在星期四	/dɔnɛʁstaːɡs/
+freitags, am Freitag	在星期五	/fʁa͡ɪtaːɡs/
+samstags, am Samstag	在星期六	/zaːmstaːɡs/
+sonntags, am Sonntag	在星期日	/zɔntaːɡs/
+Arbeitstag/Werktag	工作日	/ʔaːʁba͡ɪtstaːkʰ/
+Feiertag	节日	/fa͡ɪɛʁtaːkʰ/
+Zeitmaße	时间计量	/za͡ɪtmasə/
+die Sekunde, -n	秒	/diː zekʊndə/
+die Minute, -n	分	/diː mɪnʊtə/
+die Stunde, -n	时	/diː ʃtʊndə/
+die Woche, -n	周	/diː vɔχə/
+das Jahr, -e	年	/daːs jaːɐ̯/
+Zahlen	数字	/zaːlən/
+1 = eins	一	/a͡ɪns/
+2 = zwei	二	/zva͡ɪ/
+3 = drei	三	/dʁa͡ɪ/
+4 = vier	四	/fiɐ̯/
+5 = fünf	五	/fyːnf/
+6 = sechs	六	/zeçs/
+7 = sieben	七	/ziːbən/
+8 = acht	八	/ʔaɐχt/
+9 = neun	九	/nɔʏ̯n/
+10 = zehn	十	/zɛːn/
+11 = elf	十一	/elf/
+12 = zwölf	十二	/zvøːlf/
+13 = dreizehn	十三	/dʁa͡ɪzɛːn/
+14 = vierzehn	十四	/fiɛʁzɛːn/
+15 = fünfzehn	十五	/fyːnfzɛːn/
+16 = sechzehn	十六	/zeçzɛːn/
+17 = siebzehn	十七	/ziːbzɛːn/
+18 = achtzehn	十八	/ʔaɐχt͡sɛːn/
+19 = neunzehn	十九	/nɔʏ̯nzɛːn/
+20 = zwanzig	二十	/zvaːnzɪç/
+21 = einundzwanzig	二十一	/a͡ɪnʊndzvaːnzɪç/
+30 = dreißig	三十	/dʁa͡ɪsɪç/
+40 = vierzig	四十	/fiɛʁzɪç/
+50 = fünfzig	五十	/fyːnfzɪç/
+60 = sechzig	六十	/zeçzɪç/
+70 = siebzig	七十	/ziːbzɪç/
+80 = achtzig	八十	/ʔaɐχt͡sɪç/
+90 = neunzig	九十	/nɔʏ̯nzɪç/
+100 = (ein)hundert	一百	/hʊndɛʁt/
+101 = hunderteins	一百零一	/hʊndɛʁta͡ɪns/
+200 = zweihundert	二百	/zva͡ɪhʊndɛʁt/
+1000 = (ein)tausend	一千	/ta͡ʊsent/
+2001 = zweitausendeins	二千零一	/zva͡ɪta͡ʊsenda͡ɪns/
+1000000 = eine Million	一百万	/a͡ɪnə mɪliɔn/
+der/die erste	第一	/deːɐ̯/
+der/die zweite	第二	/deːɐ̯/
+der/die dritte	第三	/deːɐ̯/
+der/ die vierte	第四	/deːɐ̯/
+einmal	一次	/a͡ɪnmaːl/
+zweimal	二次	/zva͡ɪmaːl/
+dreimal	三次	/dʁa͡ɪmaːl/
+viermal	四次	/fiɛʁmaːl/
+ab	从…起	/ʔaːpʰ/
+aber	但是	/ʔaːbɐ̯/
+abgeben, gibt ab, hat abgegeben	交给，让出	/ʔaːbɡebən/
+abholen, holt ab, hat abgeholt	取来；接人	/ʔaːbhɔlən/
+abschließen, schließt ab, hat abgeschlossen	锁上；结束	/ʔaːbʃliːsən/
+die Achtung (Sg.)	重视；注意	/diː ʔaɐχtʊnkʰ/
+die Adresse, -n	地址	/diː ʔaːdʁɛːsə/
+die Ahnung, -en	了解，知晓	/diː ʔaːnʊnkʰ/
+aktiv	积极的	/ʔaːktɪf/
+aktuell	当前的；新潮的	/ʔaːktʊel/
+all-	全部；每，任何	/ʔaːl-/
+allein	单独的，孤单的	/ʔaːla͡ɪn/
+als	比…更；作为…	/ʔaːls/
+also	那么；这样，即	/ʔaːlsoː/
+alt	老的；旧的	/ʔaːlt/
+das Alter (Sg.)	年龄	/daːs ʔaːltɐ̯/
+die Ampel, -n	交通信号灯	/diː ʔaːmpel/
+an	在/到…旁;在…时	/ʔaːn/
+anbieten, bietet an, hat angeboten	提供，供应	/ʔaːnbiːtən/
+das Angebot, -e	供应；报价	/daːs ʔaːŋebɔt/
+ander-	另外的，其他的	/ʔaːndeːɐ̯-/
+ändern, ändert, hat geändert	改变，变化	/ɛːndɛʁn/
+anders	不一样	/ʔaːndɛʁs/
+anfangen, fängt an, hat angefangen	开始	/ʔaːnfaːŋen/
+der Anfang, ¨-e	开始，开端	/deːɐ̯ ʔaːnfaːnkʰ/
+die Angst, ¨-e	恐惧	/diː ʔaːŋst/
+ankommen, kommt an, ist angekommen	到达	/ʔaːnkɔmən/
+die Ankunft, -¨e	到达，抵达	/diː ʔaːnkʊnft/
+anmachen, macht an, hat angemacht	打开(灯，电器等)	/ʔaːnmaːχən/
+anmelden (sich), meldet an, hat angemeldet	报名，报到	/ʔaːnmeldən/
+die Anmeldung,-en	报名	/diː ʔaːnmeldʊnkʰ/
+der Anrufbeantworter, -	答录机	/deːɐ̯ ʔaːnʁʊfbeaːntvɔʁtɐ̯/
+anrufen, ruft an,  hat angerufen       Vt. (	给…)打电话	/ʔaːnʁʊfən/
+der Anruf, -e	电话，通话	/deːɐ̯ ʔaːnʁʊf/
+der Anschluss, ¨-e	连接；接线	/deːɐ̯ ʔaːnʃlʊs/
+ansehen, sieht an, hat angesehen	看，注视	/ʔaːnsɛːən/
+antworten, antwortet, hat geantwortet	回答	/ʔaːntvɔʁtən/
+die Antwort, -en	答复	/diː ʔaːntvɔʁt/
+die Anzeige, -n         N. (	报端)启事	/diː ʔaːnza͡ɪɡə/
+der Anzug, ¨-e	整套男西装	/deːɐ̯ ʔaːnzʊkʰ/
+der Apfel, ¨-	苹果	/deːɐ̯ ʔaːpfel/
+die Apotheke, -n	药房，药店	/diː ʔaːpɔthekə/
+der Apparat, -e	仪器	/deːɐ̯ ʔaːpaːʁaːt/
+arbeiten, arbeitet, hat gearbeitet	工作	/ʔaːʁba͡ɪtən/
+die Arbeit, -en	工作	/diː ʔaːʁba͡ɪt/
+arbeitslos	失业的	/ʔaːʁba͡ɪtslɔs/
+ärgern (sich), ärgert, hat geärgert	使生气	/ɛːʁɡɛʁn/
+arm	贫穷的	/ʔaːʁm/
+der Arm, -e	臂	/deːɐ̯ ʔaːʁm/
+der Artikel, -	冠词	/deːɐ̯ ʔaːʁtɪkel/
+auch	同样，也	/ʔa͡ʊχ/
+auf	在/到…上;用语言	/ʔa͡ʊf/
+Adv.	开	/ʔaːdf/
+auf jeden/auf keinen Fall	无论如何	/ʔa͡ʊf jedən/
+aufhören, hört auf, hat aufgehört	停止	/ʔa͡ʊfhøːʁən/
+aufmachen, macht auf, hat aufgemacht	打开	/ʔa͡ʊfmaːχən/
+aufpassen, passt auf, hat aufgepasst	注意	/ʔa͡ʊfpaːsən/
+aufräumen, räumt auf, hat aufgeräumt	收拾，整理	/ʔa͡ʊfʁɔ͡ʏmən/
+aufregend	令人兴奋的	/ʔa͡ʊfʁɛːɡent/
+aufstehen, steht auf, ist aufgestanden	站起；起床	/ʔa͡ʊfstɛːən/
+der Aufzug, ¨-e	电梯	/deːɐ̯ ʔa͡ʊfzʊkʰ/
+das Auge, -n	眼睛	/daːs ʔa͡ʊɡə/
+aus	从…来;用…制成	/ʔa͡ʊs/
+die Ausbildung,-en	培训	/diː ʔa͡ʊsbɪldʊnkʰ/
+der Ausflug, ¨-e	郊游	/deːɐ̯ ʔa͡ʊsflʊkʰ/
+ausfüllen, füllt aus, hat ausgefüllt	填写	/ʔa͡ʊsfyːlən/
+der Ausgang, ¨-e	出口	/deːɐ̯ ʔa͡ʊsɡaːnkʰ/
+ausgeben, gibt aus, hat ausgegeben	支出，破费	/ʔa͡ʊsɡebən/
+ausgehen, geht aus, ist ausgegangen	外出；熄灭	/ʔa͡ʊsɡɛːən/
+die Auskunft, ¨-e	答复；问讯处	/diː ʔa͡ʊskʊnft/
+das Ausland (Sg.)	外国	/daːs ʔa͡ʊslaːnt/
+ausmachen, macht aus, hat ausgemacht	关(灯)	/ʔa͡ʊsmaːχən/
+auspacken, packt aus, hat ausgepackt	打开包装；腾空	/ʔa͡ʊspakən/
+ausruhen (sich),  ruht aus, hat ausgeruht	休息	/ʔa͡ʊsʁʊən/
+aussehen, sieht aus, hat ausgesehen	长得；看起来	/ʔa͡ʊsɛːən/
+außer	除…外	/ʔa͡ʊsɐ̯/
+außerdem	此外	/ʔa͡ʊsɛʁdem/
+außerhalb	在城郊	/ʔa͡ʊsɛʁhaːlpʰ/
+aussprechen, spricht aus, hat ausgesprochen	读音，发音	/ʔa͡ʊspʁɛːçən/
+aussteigen, steigt aus, ist ausgestiegen	下车	/ʔa͡ʊsta͡ɪɡən/
+die Ausstellung,-en	展览	/diː ʔa͡ʊstelʊnkʰ/
+austragen, trägt aus, hat ausgetragen	递送	/ʔa͡ʊstʁaːɡən/
+der Ausweis, -e	证件，证明	/deːɐ̯ ʔa͡ʊsva͡ɪs/
+das Auto, -s	小汽车，轿车	/daːs ʔa͡ʊtoː/
+die Autobahn, -en	高速公路	/diː ʔa͡ʊtɔbaːn/
+der Automat, -en	自动售货机	/deːɐ̯ ʔa͡ʊtɔmaːt/
+automatisch	自动的	/ʔa͡ʊtɔmaːtɪʃ/
+das Baby, -s	婴儿	/daːs baːby/
+backen, bäckt/backt, hat gebacken	烘烤，油炸	/bakən/
+die Bäckerei, -en	面包房	/diː bɛːkɛʁa͡ɪ/
+das Bad, ¨-er	浴室；沐浴	/daːs baːt/
+baden, badet, hat gebadet	洗澡	/baːdən/
+die Bahn, -en	轨道;火车,有轨电车	/diː baːn/
+der Bahnhof, ¨-e	火车站	/deːɐ̯ baːnhɔf/
+der Bahnsteig, -e	站台	/deːɐ̯ baːnsta͡ɪkʰ/
+bald	不久，很快	/baːlt/
+der Balkon, -e	阳台	/deːɐ̯ baːlkɔn/
+der Ball, ¨-e	球	/deːɐ̯ baːl/
+die Banane, -n	香蕉	/diː baːnaːnə/
+die Band, -s	乐队	/diː baːnt/
+die Bank, -en	银行	/diː baːŋk/
+die Bank, ¨-e	长椅，长凳	/diː baːŋk/
+bar	现金的	/baːɐ̯/
+der Basketball, ¨-e	篮球	/deːɐ̯ baːsketbaːl/
+basteln, bastelt, hat gebastelt	制作，捣鼓	/baːsteln/
+der Bauch, ¨-e	腹，肚子	/deːɐ̯ ba͡ʊχ/
+bauen, baut, hat gebaut	建造	/ba͡ʊən/
+der Baum, ¨-e	树，树木	/deːɐ̯ ba͡ʊm/
+die Baustelle, -n	建筑工地	/diː ba͡ʊstelə/
+beantworten, beantwortet, hat beantwortet	回答	/beaːntvɔʁtən/
+bedanken (sich), bedankt, hat bedankt	感谢	/bedaːnkən/
+bedeuten, bedeutet, hat bedeutet	意思是	/bedɔʏ̯tən/
+beeilen (sich), beeilt, hat beeilt	赶紧，赶快	/beːɪlən/
+beenden, beendet, hat beendet	结束，完成	/beːndən/
+beginnen, beginnt, hat begonnen	开始，着手	/beɡɪnən/
+begründen, begründet, hat begründet	论证，说明理由	/beɡʁyːndən/
+bei	在…地方;在某人 处	/ba͡ɪ/
+beide	俩，双	/ba͡ɪdə/
+das Bein, -e	腿	/daːs ba͡ɪn/
+bekannt	熟悉的，知名的	/bekaːnt/
+der/die Bekannte, -n	熟人	/deːɐ̯/
+bekommen, bekommt, hat bekommen	得到	/bekɔmən/
+beliebt	受欢迎的	/beliːbt/
+benutzen, benutzt, hat benutzt	利用	/benʊt͡sən/
+bequem	舒适的	/bekfem/
+beraten, berät, hat beraten	给…出主意	/bɛʁaːtən/
+der Berg, -e	山	/deːɐ̯ bɛʁkʰ/
+berichten, berichtet, hat berichtet	报告，告知；报道	/bɛʁɪçtən/
+der Beruf, -e	职业	/deːɐ̯ bɛʁʊf/
+berühmt	著名的	/bɛʁyːmt/
+der Bescheid (bekommen/geben/sagen)	消息，答复	/deːɐ̯ beʃa͡ɪt (bekɔmən/
+beschreiben, beschreibt, hat beschrieben	描述	/beʃʁa͡ɪbən/
+beschweren (sich), beschwert, hat beschwert	抱怨，申诉	/beʃvɛʁən/
+besetzt	被占领的	/beset͡st/
+besichtigen, besichtigt, hat besichtigt	参观	/besɪçtɪɡən/
+besonders	特别，尤其	/besɔndɛʁs/
+bestätigen, bestätigt, hat bestätigt	证明，确认	/bestɛːtɪɡən/
+bestehen, besteht, hat bestanden	通过；由…构成	/bestɛːən/
+bestellen, bestellt, hat bestellt	点（菜）；预定	/bestelən/
+der Besuch, -e	访问，看望；参观	/deːɐ̯ besʊχ/
+besuchen, besucht, hat besucht	探望；参观	/besʊχən/
+das Bett, -en	床	/daːs bet/
+bewerben (sich), bewirbt, hat beworben	谋求，申请	/bevɛʁbən/
+die Bewerbung, -en	申请	/diː bevɛʁbʊnkʰ/
+bewölkt	多云的	/bevøːlkt/
+die Wolke, -n	云	/diː vɔlkə/
+bezahlen, bezahlt, hat bezahlt	付钱	/bezaːlən/
+die Bibliothek, -en	图书馆	/diː bɪbliɔthek/
+das Bier, -e	啤酒	/daːs biɐ̯/
+das Bild, -er	图片，照片	/daːs bɪlt/
+billig	便宜的	/bɪlɪç/
+bis	直到	/bɪs/
+bisschen	少量，少许	/bɪsʃən/
+bitte          Part.	请;可以;再说一遍	/bɪtə paːʁt/
+die Bitte, -n	请求	/diː bɪtə/
+bitten, bittet, hat gebeten	请求	/bɪtən/
+bitter	苦的	/bɪtɐ̯/
+das Blatt, ¨-er	叶，片；页，张	/daːs blaːt/
+bleiben,  bleibt, ist geblieben	逗留，停留	/bla͡ɪbən/
+der Bleistift, -e	铅笔	/deːɐ̯ bla͡ɪstɪft/
+blöd	愚蠢的	/bløːt/
+der/das Blog, -s	博客	/deːɐ̯/
+blond	金黄色的	/blɔnt/
+die Blume, -n	花	/diː blʊmə/
+die Bluse, -n	女衬衫	/diː blʊsə/
+die Bohne, -n	豆子	/diː boːnə/
+böse	恶劣的；恼火的	/bøːsə/
+braten, brät, hat gebraten	炸，煎，烤	/bʁaːtən/
+brauchen, braucht, hat gebraucht	需要	/bʁa͡ʊχən/
+der Brief, -e	信件	/deːɐ̯ bʁiːf/
+die Briefmarke, -n	邮票	/diː bʁiːfmaːʁkə/
+die Brille, -n	眼镜	/diː bʁɪlə/
+bringen, bringt, hat gebracht	拿来，带来;送，赔	/bʁɪŋen/
+das Brot, -e	面包	/daːs bʁɔt/
+das Brötchen, -	小面包	/daːs bʁøːtχən/
+die Brücke, -n	桥	/diː bʁyːkə/
+das Buch, ¨-er	书	/daːs bʊχ/
+buchen, bucht, hat gebucht	预定	/bʊχən/
+der Buchstabe, -n	字母	/deːɐ̯ bʊχstaːbə/
+buchstabieren, buchstabiert, hat buchstabiert	拼写	/bʊχstaːbiɛʁən/
+bunt	彩色的	/bʊnt/
+das Büro, -	办公室	/daːs byːʁoː/
+der Bus, -se	公共汽车	/deːɐ̯ bʊs/
+die Butter (Sg.)	黄油	/diː bʊtɐ̯/
+das Café, -s	咖啡馆	/daːs kaːfé/
+die Cafeteria, -s	自助餐馆	/diː kaːfetɛʁia/
+chatten,  chattet, hat gechattet	聊天	/çaːtən/
+der Chef, -s / die Chefin,-nen	领导	/deːɐ̯ çef/
+der Club, -s / Klub, -s	俱乐部	/deːɐ̯ clʊpʰ/
+der/das Comic, -s	连环画	/deːɐ̯/
+der Computer, -	电脑	/deːɐ̯ kɔmpʊtɐ̯/
+die Creme, -s/-n	奶油；面霜	/diː cʁɛːmə/
+da	这/那儿; 这/那时	/da/
+da(r) (Bsp. darauf, darüber)       Adv. da	构成代副词	/da ʔaːdf. da/
+dabei (sein), ist dabei, war dabei, ist dabei gewesen	在场；正准备	/daːba͡ɪ/
+dafür/dagegen sein, ist dafür/dagegen, war dafür/dagegen, ist dafür/dagegen gewesen	赞同/反对	/daːfyːɐ̯/
+damals	当时，那时候	/daːmaːls/
+die Dame, -n	女士	/diː daːmə/
+daneben         Adv. （	在）旁边	/daːnebən ʔaːdf. （/
+der Dank (Sg.)	感谢	/deːɐ̯ daːŋk/
+danke          Part.	谢谢	/daːnkə paːʁt/
+danken, dankt, hat gedankt	感谢	/daːnkən/
+dann	然后；那么	/daːn/
+dass	连接从句	/daːs/
+die Datei, -en	资料，数据	/diː daːta͡ɪ/
+das Datum, -en	日期	/daːs daːtʊm/
+dauern, dauert, hat gedauert	持续	/da͡ʊɛʁn/
+denken, denkt, hat gedacht	思考；想念	/denkən/
+denn	因为	/den/
+deshalb	因此	/deshaːlpʰ/
+deutlich	清楚的	/dɔʏ̯tlɪç/
+dick	胖的	/dɪk/
+das Ding, -e	东西，物件	/daːs dɪnkʰ/
+direkt	直接的	/dɪʁɛːkt/
+die Disco, -s / die Disko, -s	迪斯科(舞厅)	/diː dɪscoː/
+diskutieren, diskutiert, hat diskutiert	讨论，商议	/dɪskʊtiɛʁən/
+doch	肯定回答(对于否 定的陈述句/疑问句)	/dɔχ/
+Part.(	小品词)加强语气	/paːʁt/
+das Doppelzimmer, -	双人间	/daːs dɔpelzɪmɐ̯/
+das Dorf, ¨-er	农村，村庄	/daːs dɔʁf/
+dort, -her, -hin	那儿，从-，朝-	/dɔʁt/
+draußen	在外面，户外	/dʁa͡ʊsən/
+dringend	紧急的	/dʁɪŋent/
+drinnen	在里面， 室内	/dʁɪnən/
+drüben	在那边	/dʁyːbən/
+drücken, drückt,  hat gedrückt	压，挤，按	/dʁyːkən/
+drucken, druckt,  hat gedruckt	印刷	/dʁʊkən/
+der Drucker, -	打印机	/deːɐ̯ dʁʊkɐ̯/
+dumm	笨的	/dʊm/
+dunkel	黑暗的；深色的	/dʊnkel/
+dünn	薄的; 细的; 瘦的	/dyːn/
+durch	经过，穿过	/dʊʁχ/
+dürfen, darf, hat gedurft	允许, 可以(Modalverb)	/dyːʁfən/
+der Durst (Sing.)	口渴	/deːɐ̯ dʊʁst/
+die Dusche, -n	淋浴室；淋浴	/diː dʊʃə/
+duschen (sich), duscht, hat geduscht	洗淋浴	/dʊʃən/
+das E-Book, -s	电子书	/daːs eː-boːk/
+echt	真的	/eçt/
+die Ecke, -n	角；角落	/diː ekə/
+egal	一样的；无所谓	/eɡaːl/
+die Ehefrau, -en / der Ehemann, ¨-er/ der Ehepartner, -	妻子；丈夫；夫妻	/diː ɛːefʁa͡ʊ/
+das Ei, -er	蛋	/daːs a͡ɪ/
+eigen	自己的	/a͡ɪɡən/
+eigentlich	原先的；真实的	/a͡ɪɡentlɪç/
+eilig	紧急的	/a͡ɪlɪç/
+einfach	单一的，简单的	/a͡ɪnfaːχ/
+Part.	干脆，简直	/paːʁt/
+der Eingang, ¨-e	入口	/deːɐ̯ a͡ɪŋaːnkʰ/
+einig-	几个, 一些	/a͡ɪnɪç-/
+einkaufen, kauft ein, hat eingekauft	购物	/a͡ɪnka͡ʊfən/
+das Einkaufszentrum, -en	购物中心	/daːs a͡ɪnka͡ʊfszentʁʊm/
+einladen, lädt ein, hat eingeladen	邀请	/a͡ɪnlaːdən/
+die Einladung, -en	邀请	/diː a͡ɪnlaːdʊnkʰ/
+einpacken, packt ein, hat eingepackt	包，装	/a͡ɪnpakən/
+einsteigen, steigt ein, ist eingestiegen	上 (车)	/a͡ɪnsta͡ɪɡən/
+eintragen (sich),  trägt ein, hat eingetragen	登记，记入，注册	/a͡ɪntʁaːɡən/
+der Eintritt, -e	入场	/deːɐ̯ a͡ɪntʁɪt/
+einverstanden sein, ist einverstanden, war einverstanden, ist einverstanden gewesen	同意	/a͡ɪnfɛʁstaːndən za͡ɪn/
+einzeln	单个的	/a͡ɪnzeln/
+einziehen, zieht ein, ist eingezogen	搬入	/a͡ɪnziɛːən/
+das Eis (Sg.)	冰	/daːs a͡ɪs/
+die (E-)Mail, -s	电子邮件	/diː maɪl/
+der Empfänger, –	收件人	/deːɐ̯ empfɛːŋɐ̯/
+empfehlen, empfiehlt, hat empfohlen	推荐	/empfɛːlən/
+das Ende, -n	结尾	/daːs endə/
+enden, endet, hat geendet	结束	/endən/
+endlich	终于	/endlɪç/
+eng	窄的，紧的	/enkʰ/
+entschuldigen (sich), entschuldigt, hat entschuldigt	原谅;请求原谅	/entʃʊldɪɡən/
+die Entschuldigung, -en	原谅	/diː entʃʊldɪɡʊnkʰ/
+das Erdgeschoss,-e	底层	/daːs ɛʁdɡeʃɔs/
+die Erfahrung, -en	经验	/diː ɛʁfaːʁʊnkʰ/
+erinnern (sich), erinnert, hat erinnert	回想起	/ɛʁɪnɛʁn/
+erkältet sein, ist erkältet,  war erkältet, ist erkältet gewesen	感冒	/ɛʁkɛːltet za͡ɪn/
+erklären, erklärt, hat erklärt	解释	/ɛʁklɛːʁən/
+erlauben, erlaubt, hat erlaubt	准许，允许	/ɛʁla͡ʊbən/
+erlaubt sein, ist erlaubt, war erlaubt, ist erlaubt gewesen	被许可	/ɛʁla͡ʊbt za͡ɪn/
+die Erlaubnis (Sg.)	同意，允许	/diː ɛʁla͡ʊbnɪs/
+die Ermäßigung,-en	降低；优惠价	/diː ɛʁmɛːsɪɡʊnkʰ/
+erreichen, erreicht, hat erreicht	够得着；赶上	/ɛʁʁa͡ɪçən/
+erst	先；才	/ɛʁst/
+der/die Erwachsene,-n	成人	/deːɐ̯/
+erzählen, erzählt, hat erzählt	讲述，叙述	/ɛʁzɛːhlən/
+essen, isst, hat gegessen	吃	/esən/
+das Essen, -	吃；饭菜；宴会	/daːs esən/
+etwas	某事物,一些事物	/etvaːs/
+das Fach, ¨-er	专业，学科	/daːs faːχ/
+(ab)fahren, fährt (ab), ist (ab)gefahren	驶去；起程	/faːʁən/
+die Abfahrt, -en	启程，出发	/diː ʔaːbfaːʁt/
+die Fahrkarte, -n	车票	/diː faːʁkaːʁtə/
+der Fahrplan, ¨-e	行车时刻表	/deːɐ̯ faːʁplaːn/
+das (Fahr)Rad, ¨-er	自行车	/daːs ʁaːt/
+fallen, fällt, ist gefallen	掉，摔，落	/faːlən/
+falsch	错误的	/faːlʃ/
+die Familie, -n	家庭	/diː faːmɪliː/
+der Familienname, -n	姓	/deːɐ̯ faːmɪliːnaːmə/
+der Fan, -s	迷，狂热爱好者	/deːɐ̯ faːn/
+fantastisch	狂热的	/faːntaːstɪʃ/
+die Farbe, -n	颜色	/diː faːʁbə/
+fast	几乎，差不多	/faːst/
+faul	懒惰的	/fa͡ʊl/
+fehlen, fehlt, hat gefehlt	缺少；缺席	/fɛːlən/
+der Fehler, -	错误	/deːɐ̯ fɛːlɐ̯/
+die Feier, -n	庆祝	/diː fa͡ɪɐ̯/
+feiern, feiert, hat gefeiert	庆祝	/fa͡ɪɛʁn/
+das Fenster, -	窗户	/daːs fenstɐ̯/
+die Ferien (Pl.)	假期	/diː fɛʁiːn/
+fernsehen, sieht fern, hat ferngesehen	看电视	/fɛʁnsɛːən/
+der Fernseher, -	电视机	/deːɐ̯ fɛʁnsɛːɐ̯/
+fertig sein, ist fertig, war fertig, ist fertig gewesen	准备就绪	/fɛʁtɪkʰ za͡ɪn/
+das Fest, -e	庆祝；节日	/daːs fest/
+das Festival, -s	会演；联欢会	/daːs festɪfaːl/
+fett	肥的	/fet/
+das Fieber (Sg.)	发烧	/daːs fiːbɐ̯/
+der Film, -e	电影	/deːɐ̯ fɪlm/
+finden, findet, hat gefunden	找到；觉得	/fɪndən/
+die Firma, -en	公司	/diː fɪʁma/
+der Fisch, -e	鱼	/deːɐ̯ fɪʃ/
+fit sein, ist fit, war fit, ist fit gewesen	精力充沛	/fɪt za͡ɪn/
+die Flasche, -n	瓶子	/diː flaːʃə/
+das Fleisch (Sg.)	肉	/daːs fla͡ɪʃ/
+fleißig	勤奋的	/fla͡ɪsɪç/
+(ab)fliegen, fliegt (ab), ist (ab)geflogen	飞行；乘飞机	/fliːɡən/
+der Flohmarkt, ¨-e	跳蚤市场	/deːɐ̯ floːmaːʁkt/
+der Flug, ¨-e	飞行；飞机	/deːɐ̯ flʊkʰ/
+der Flughafen, ¨	机场	/deːɐ̯ flʊɡhaːfən/
+das Flugzeug, -e	飞机	/daːs flʊɡzɔʏ̯kʰ/
+der Fluss, ¨-e	河流	/deːɐ̯ flʊs/
+das Formular, -e	表格	/daːs fɔʁmʊlaːɐ̯/
+fotografieren, fotografiert, hat fotografiert	照相，摄影	/fɔtɔɡʁaːfiɛʁən/
+das Foto, -s	照片	/daːs fɔtoː/
+die Frage, -n	问题	/diː fʁaːɡə/
+fragen, fragt, hat gefragt	提问	/fʁaːɡən/
+die Frau, -en	女子；妻子	/diː fʁa͡ʊ/
+frei	自由的;空的;免费 的	/fʁa͡ɪ/
+freiwillig	自愿的	/fʁa͡ɪvɪlɪç/
+die Freizeit (Sg.)	闲暇时间	/diː fʁa͡ɪza͡ɪt/
+fremd	外来的；他人的	/fʁɛːmt/
+freuen (sich), freut, hat gefreut	感到高兴	/fʁɔʏ̯ən/
+der Freund, -e, / die Freundin, -nen	朋友	/deːɐ̯ fʁɔʏ̯nt/
+freundlich	友好的	/fʁɔʏ̯ndlɪç/
+frisch	新鲜的	/fʁɪʃ/
+froh	欢乐的	/fʁoː/
+früh	早的	/fʁyː/
+früher	更早的，以前的	/fʁyːɐ̯/
+das Frühstück (Sg.)	早餐	/daːs fʁyːstyːk/
+frühstücken, frühstückt, hat gefrühstückt	用早餐	/fʁyːstyːkən/
+fühlen (sich), fühlt, hat gefühlt	感觉	/fyːlən/
+der Führerschein, -e	驾照	/deːɐ̯ fyːʁɛːʁʃa͡ɪn/
+die Führung, -en	管教，训练；领导	/diː fyːʁʊnkʰ/
+die Fundsachen (Pl.)	失物招领	/diː fʊndsaːχən/
+für	为了；对于	/fyːɐ̯/
+furchtbar	可怕的	/fʊʁχtbaːɐ̯/
+der Fuß, ¨-e	脚	/deːɐ̯ fʊs/
+der Fußball, ¨-e	足球	/deːɐ̯ fʊsbaːl/
+die Gabel, -n	叉子	/diː ɡaːbel/
+ganz	全部；完全	/ɡaːnz/
+die Garage, -n	车库	/diː ɡaːʁaːɡə/
+der Garten, ¨	花园	/deːɐ̯ ɡaːʁtən/
+der Gast, ¨-e	客人	/deːɐ̯ ɡaːst/
+geben, gibt, hat gegeben	给，送给，提供	/ɡebən/
+geboren	出生的	/ɡebɔʁən/
+Geburts- (jahr, ort, tag),  (-e, -e, -e)	出生年份;出生地;生日	/ɡebʊʁts-/
+geehrt	尊敬的	/ɡeːhʁt/
+gefährlich	危险的	/ɡefɛːhʁlɪç/
+gefallen, gefällt,  hat gefallen	喜欢，中意	/ɡefaːlən/
+gegen	向, 朝; 反对, 对抗	/ɡeɡən/
+das Gegenteil, -e	反方，对立面	/daːs ɡeɡenta͡ɪl/
+gegenüber	在…对面	/ɡeɡenyːbɐ̯/
+das Gehalt, ¨-er	内容；工资	/daːs ɡɛːaːlt/
+gehen, geht, ist gegangen	步行；去往	/ɡɛːən/
+gehören, gehört,  hat gehört	属于	/ɡɛːøːʁən/
+das Geld (Sg.)	金钱	/daːs ɡelt/
+die Geldbörse, -n	钱包	/diː ɡeldbøːʁsə/
+das Gemüse (Sg.)	蔬菜	/daːs ɡemyːsə/
+genau	准确的	/ɡena͡ʊ/
+genug	足够	/ɡenʊkʰ/
+das Gepäck (Sg.)	行李	/daːs ɡepɛːk/
+gerade	正在；刚刚	/ɡɛʁaːdə/
+geradeaus	一直往前	/ɡɛʁaːdea͡ʊs/
+das Gerät, -e	工具；设备	/daːs ɡɛʁɛːt/
+das Gericht, -e	菜	/daːs ɡɛʁɪçt/
+gern, lieber, am liebsten	喜欢	/ɡɛʁn/
+das Geschäft, -e	商店	/daːs ɡeʃɛːft/
+das Geschenk, -e	礼物	/daːs ɡeʃeŋk/
+das Geschirr (Sg.)	餐具	/daːs ɡeʃɪʁʁ/
+das Gesicht, -er	脸，面孔	/daːs ɡesɪçt/
+das Gespräch, -e	谈话	/daːs ɡespʁɛːç/
+gestern	昨天	/ɡestɛʁn/
+gesund	健康的	/ɡesʊnt/
+die Gesundheit (Sg.)	健康	/diː ɡesʊndha͡ɪt/
+das Getränk, -e	饮料	/daːs ɡetʁɛːŋk/
+Die Getränkekarte, bitte!	饮料单	/diː ɡetʁɛːnkekaːʁtə/
+gewinnen, gewinnt, hat gewonnen	赢得；获奖	/ɡevɪnən/
+das Gewitter, -	雷阵雨，暴风雨	/daːs ɡevɪtɐ̯/
+die Gitarre, -n	吉他	/diː ɡɪtaːʁʁɛː/
+das Glas, ¨-er	玻璃, 玻璃杯; 眼镜	/daːs klaːs/
+glauben, glaubt,  hat geglaubt	以为, 相信; 信任	/kla͡ʊbən/
+gleich	相同的	/kla͡ɪç/
+das Gleis, -e	轨道	/daːs kla͡ɪs/
+das Glück (Sg.)	幸运；幸福	/daːs klyːk/
+glücklich	幸运的	/klyːklɪç/
+der Glückwunsch, ¨-e	祝愿，祝贺	/deːɐ̯ klyːkvʊnʃ/
+gratulieren, gratuliert, hat gratuliert	祝贺	/ɡʁaːtʊliɛʁən/
+grillen, grillt, hat gegrillt	烧烤	/ɡʁɪlən/
+die Grippe (Sg.)	流感	/diː ɡʁɪpə/
+groß	大的	/ɡʁos/
+die Größe, -n	大小，尺寸	/diː ɡʁœsə/
+die Gruppe, -n	群，组	/diː ɡʁʊpə/
+der Gruß, ¨-e	问候	/deːɐ̯ ɡʁʊs/
+gültig sein, ist gültig, war gültig, ist gültig gewesen	有效，生效	/ɡyːltɪkʰ za͡ɪn/
+günstig	有益的；善意的	/ɡyːnstɪkʰ/
+gut, besser, am besten	好的	/ɡʊt/
+das Haar, -e	头发	/daːs haːɐ̯/
+haben, hat, hat gehabt	有；患	/haːbən/
+das Hähnchen, -	仔鸡	/daːs hɛːhnχən/
+die Halle, -n	大厅；会客厅	/diː haːlə/
+hallo          Intj.	喂；你好	/haːloː ɪntj/
+der Hals, ¨-e	颈, 脖子; 喉咙	/deːɐ̯ haːls/
+halten, hält, hat gehalten	拿着; 保持; 停留	/haːltən/
+die Haltestelle, -n	车站	/diː haːltestelə/
+der Hamburger, -	汉堡人；汉堡包	/deːɐ̯ haːmbʊʁɡɐ̯/
+die Hand, ¨-e	手	/diː haːnt/
+das Handtuch, ¨-er	毛巾，手巾	/daːs haːndtʊχ/
+das Handy, -s	手机	/daːs haːndy/
+hängen, hängt, hat gehangen/gehängt	悬挂;取决于;停滞	/hɛːŋen/
+hart	硬的; 艰苦; 激烈	/haːʁt/
+hässlich	丑的；讨厌的	/hɛːslɪç/
+die Hauptstadt, ¨-e	首都，首府	/diː ha͡ʊptstaːdt/
+das Haus, ¨-er	房屋	/daːs ha͡ʊs/
+der Haushalt, -e	家务	/deːɐ̯ ha͡ʊshaːlt/
+das Heft, -e	练习本	/daːs heft/
+die Heimat (Sg.)	家乡	/diː ha͡ɪmaːt/
+heiraten, heiratet, hat geheiratet	结婚	/ha͡ɪʁaːtən/
+heiß	热的	/ha͡ɪs/
+heißen, heißt, hat geheißen	称为	/ha͡ɪsən/
+die Heizung, -en	供暖	/diː ha͡ɪzʊnkʰ/
+helfen, hilft, hat geholfen	帮助	/helfən/
+hell	明亮的；浅色的	/hel/
+das Hemd, -en	汗衫，衬衫	/daːs hemt/
+her/her-/-her	到这儿来	/hɐ̯/
+heraus/raus	出来；出于	/hɛʁa͡ʊs/
+herein/rein	进来	/hɛʁa͡ɪn/
+der Herd, -e	炉灶	/deːɐ̯ hɛʁt/
+der Herr, -en	男子；先生	/deːɐ̯ hɛʁʁ/
+herstellen, stellt her, hat hergestellt	生产	/hɛʁstelən/
+herunterladen, lädt herunter, hat heruntergeladen	下载	/hɛʁʊntɛʁlaːdən/
+herzlich	衷心的	/hɛʁzlɪç/
+heute	今天	/hɔʏ̯tə/
+hier	这；朝这儿	/hiɐ̯/
+die Hilfe (Sg.)	帮助	/diː hɪlfə/
+der Himmel (Sg.)	天空	/deːɐ̯ hɪmel/
+hin/hin-/-hin	向，往那里	/hɪn/
+hinten	后面，背后	/hɪntən/
+hinter	在后面；到后面	/hɪntɐ̯/
+das Hobby, -s	爱好	/daːs hɔby/
+hoch	高的	/hɔχ/
+die Hochzeit, -en	婚礼	/diː hɔχza͡ɪt/
+hoffen, hofft, hat gehofft	希望，期望	/hɔfən/
+hoffentlich	但愿	/hɔfentlɪç/
+holen, holt, hat geholt	拿取, 捎带;获得,买	/hɔlən/
+die Homepage, -s	主页	/diː hɔmepaːɡə/
+hören, hört, hat gehört	听见	/høːʁən/
+die Hose, -n	裤子	/diː hɔsə/
+das Hotel, -s	旅馆，宾馆	/daːs hɔtel/
+der Hund, -e	狗	/deːɐ̯ hʊnt/
+der Hunger (Sg.)	饥饿	/deːɐ̯ hʊŋɐ̯/
+husten, hustet, hat gehustet	咳嗽	/hʊstən/
+die Idee, -n	主意，想法	/diː ɪdeː/
+immer	总是 ；永远	/ɪmɐ̯/
+in	在/到…里/内	/ɪn/
+die Information,-en	信息	/diː ɪnfɔʁmaːtiɔn/
+informieren (sich) (über), informiert, hat informiert	通知；了解	/ɪnfɔʁmiɛʁən/
+die Insel, -n	岛屿	/diː ɪnsel/
+das Instrument, -e	乐器	/daːs ɪnstʁʊment/
+intelligent	聪明的	/ɪntelɪɡent/
+das Interesse, -n	兴趣，爱好	/daːs ɪntɛʁɛːsə/
+interessieren (sich), interessiert, hat interessiert	使感兴趣	/ɪntɛʁɛːsiɛʁən/
+interessant	有趣的	/ɪntɛʁɛːsaːnt/
+international	国际的	/ɪntɛʁnaːtiɔnaːl/
+das Internet (Sg.)	互联网	/daːs ɪntɛʁnet/
+das Interview, -s	采访，访问	/daːs ɪntɛʁfiːv/
+ja          Part.	是，对，的确	/ja paːʁt/
+die Jacke, -n	短上衣，夹克衫	/diː jakə/
+die Jeans (Pl.)	牛仔裤	/diː jeaːns/
+jeder, e, s	每，各	/jedeːɐ̯/
+jemand	某人	/jemaːnt/
+jetzt	现在，目前	/jet͡st/
+der Job, -s	工作	/deːɐ̯ jɔpʰ/
+joggen, joggt, ist/hat gejoggt	慢跑	/jɔɡɡən/
+die Jugendherberge, -n	青少年客栈	/diː jʊɡendhɛʁbɛʁɡə/
+der/die Jugendliche, -n	青少年	/deːɐ̯/
+jung	年轻的	/jʊnkʰ/
+der Junge, -n	男孩，小伙子	/deːɐ̯ jʊŋe/
+der Kaffee, -s	咖啡	/deːɐ̯ kaːfeː/
+der Kalender, -	日历	/deːɐ̯ kaːlendeːɐ̯/
+kalt	冷的	/kaːlt/
+die Kamera, -s	摄影机，照相机	/diː kaːmɛʁa/
+kaputt	坏了的	/kaːpʊt/
+die Karte, -n	卡片	/diː kaːʁtə/
+die Kartoffel, -n	土豆	/diː kaːʁtɔfel/
+der Käse (Sg.)	奶酪	/deːɐ̯ kɛːsə/
+die Kasse, -n	收款处	/diː kaːsə/
+die Katze, -n	猫	/diː kaːt͡sə/
+kaufen, kauft, hat gekauft	购买	/ka͡ʊfən/
+das Kaufhaus, -¨er	百货商店	/daːs ka͡ʊfha͡ʊs/
+kein, e	没有，无	/ka͡ɪn/
+der Keller, -	地下室	/deːɐ̯ kelɐ̯/
+kennen, kennt, hat gekannt	认识；知道	/kenən/
+kennenlernen, lernt kennen, hat kennengelernt	认识，结识	/kenenlɛʁnən/
+die Kenntnisse (Pl.)	知识，学问	/diː kentnɪsə/
+die Kette, -n	项链	/diː ketə/
+der Kindergarten, ¨-	幼儿园	/deːɐ̯ kɪndɛʁɡaːʁtən/
+das Kino, -s	电影院	/daːs kɪnoː/
+der Kiosk, -e	售货亭，小卖部	/deːɐ̯ kiɔsk/
+die Kirche, -n	教堂	/diː kɪʁχə/
+klappen, klappt, hat geklappt	成功，顺当	/klaːpən/
+klar	清楚的，明白的	/klaːɐ̯/
+das Klavier, -e	钢琴	/daːs klaːfiɐ̯/
+das Kleid, -er	连衣裙	/daːs kla͡ɪt/
+die Kleidung (Sg.)	衣服，服装	/diː kla͡ɪdʊnkʰ/
+klein	小的，矮的	/kla͡ɪn/
+klug	聪明的	/klʊkʰ/
+kochen, kocht, hat gekocht	烧菜，做饭	/kɔχən/
+der Koffer, -	行李箱	/deːɐ̯ kɔfɐ̯/
+der Kollege, -n / die Kollegin, -nen	同事	/deːɐ̯ kɔleɡə/
+komisch	滑稽的；古怪的	/kɔmɪʃ/
+kommen, kommt, ist gekommen	来；到达	/kɔmən/
+können, kann, hat gekonnt	能够(Modalverb)	/kœnən/
+der Kontakt, -e	接触，联系	/deːɐ̯ kɔntaːkt/
+das Konto, -en	账户	/daːs kɔntoː/
+kontrollieren, kontrolliert, hat kontrolliert	控制，支配	/kɔntʁɔliɛʁən/
+das Konzert, -e	音乐会	/daːs kɔnzɛʁt/
+der Kopf, ¨-e	头	/deːɐ̯ kɔpf/
+der Körper, -	身体	/deːɐ̯ køːʁpɐ̯/
+die Kosmetik (Sg.)	化妆	/diː kɔsmetɪk/
+kosten, kostet, hat gekostet	价值；花费	/kɔstən/
+kostenlos	无价的	/kɔstenlɔs/
+krank	生病的	/kʁaːŋk/
+das Krankenhaus, ¨-er	医院	/daːs kʁaːnkenha͡ʊs/
+die Krankenkasse, -n	疾病保险机构	/diː kʁaːnkenkaːsə/
+die Krankheit, -en	疾病	/diː kʁaːnkha͡ɪt/
+der Kredit, -e	信贷，贷款	/deːɐ̯ kʁɛːdɪt/
+die Kreuzung, -en	十字路口	/diː kʁɔʏ̯zʊnkʰ/
+kriegen, kriegt, hat gekriegt	得到；抓住	/kʁiːɡən/
+der Krimi, -s	侦探故事/电影	/deːɐ̯ kʁɪmi/
+die Küche, -n	厨房	/diː kyːçə/
+der Kuchen, -	蛋糕	/deːɐ̯ kʊχən/
+kühl	凉的	/kyːl/
+der Kühlschrank, ¨-e	冰箱	/deːɐ̯ kyːlʃʁaːŋk/
+die Kultur, -en	文化	/diː kʊltʊɐ̯/
+kümmern (sich), kümmert, hat gekümmert	关心	/kyːmɛʁn/
+der Kunde, -n / die Kundin, -nen	顾客	/deːɐ̯ kʊndə/
+kündigen, kündigt, hat gekündigt	解约，解雇	/kyːndɪɡən/
+die Kunst, ¨-e	艺术	/diː kʊnst/
+der Kurs, -e	课程	/deːɐ̯ kʊʁs/
+kurz	短的	/kʊʁz/
+lachen, lacht, hat gelacht	笑	/laːχən/
+der Laden, ¨-	商店	/deːɐ̯ laːdən/
+die Lampe, -n	灯，灯具	/diː laːmpə/
+das Land, ¨-er	土地, 农村, 国家	/daːs laːnt/
+die Landschaft, -en	风景	/diː laːndʃaːft/
+lang	长的，久的	/laːnkʰ/
+lange	长时间地	/laːŋe/
+langsam	慢的	/laːŋsaːm/
+langweilig	无聊的	/laːŋva͡ɪlɪç/
+der/das Laptop, -s	笔记本电脑	/deːɐ̯/
+lassen, lässt, hat gelassen	许可，使，让	/laːsən/
+laufen, läuft, ist gelaufen	跑	/la͡ʊfən/
+laut	大声的	/la͡ʊt/
+leben, lebt, hat gelebt	活着；生活	/lebən/
+das Leben, -	生命	/daːs lebən/
+die Lebensmittel (Pl.)	食物	/diː lebensmɪtel/
+leer	空的	/leːɐ̯/
+legen, legt, hat gelegt	放，摆；安置	/leɡən/
+leicht	轻的；容易的	/la͡ɪçt/
+leider	可惜	/la͡ɪdeːɐ̯/
+leidtun/leid tun, tut leid, hat leidgetan	使感到抱歉	/la͡ɪdtʊn/
+leihen, leiht, hat geliehen	借	/la͡ɪhən/
+leise	小声的	/la͡ɪsə/
+lernen, lernt, hat gelernt	学习	/lɛʁnən/
+lesen, liest, hat gelesen	阅读	/lesən/
+letzt	最后的；最近的	/let͡st/
+die Leute (Pl.)	人们，大家	/diː lɔʏ̯tə/
+das Licht, -er	光线	/daːs lɪçt/
+lieb	友好的; 受欢迎的	/liːpʰ/
+lieben, liebt, hat geliebt	爱，喜爱	/liːbən/
+Lieblings-	最爱的+其他名词	/liːblɪŋs-/
+das Lied, -er	歌曲	/daːs liːt/
+liefern, liefert, hat geliefert	供应，交付	/liːfɛʁn/
+liegen, liegt, hat/ist gelegen	躺；位于；在于	/liːɡən/
+der Link, -s	链接	/deːɐ̯ lɪŋk/
+links	在左边，靠左	/lɪnks/
+der Löffel, -	勺子，汤匙	/deːɐ̯ lœfel/
+das Lokal, -e	饭馆，酒馆	/daːs lɔkaːl/
+die Lüge, -n	谎言	/diː lyːɡə/
+lügen, lügt, hat gelogen	说谎	/lyːɡən/
+die Lust (Sg.)	欲望；兴致	/diː lʊst/
+lustig	有趣的	/lʊstɪkʰ/
+machen, macht, hat gemacht	做，制造；造成	/maːχən/
+das Mädchen, -	女孩	/daːs mɛːdχən/
+der Magen, ¨-	胃	/deːɐ̯ maːɡən/
+die Mailbox, -en	邮箱	/diː maɪlboks/
+mal / das Mal, -e	次，回	/maːl/
+malen, malt, hat gemalt	绘画	/maːlən/
+man	人们，有人	/maːn/
+manch-	有些	/maːnχ-/
+der Mann, ¨-er	男子；丈夫	/deːɐ̯ maːn/
+männlich	雄的，男性的	/mɛːnlɪç/
+die Mannschaft,-en	队，球队	/diː maːnʃaːft/
+der Mantel, ¨-	大衣	/deːɐ̯ maːntel/
+der Markt, ¨-e	市场；集市	/deːɐ̯ maːʁkt/
+die Maschine, -n	机器，机械	/diː maːʃɪnə/
+das Medikament,-e	药品，药物	/daːs medɪkaːment/
+das Meer, -e	海，海洋	/daːs meːɐ̯/
+mehr	更，更多	/mɛːɐ̯/
+meinen, meint, hat gemeint	认为	/ma͡ɪnən/
+die Meinung, -en	看法，观点	/diː ma͡ɪnʊnkʰ/
+meist	大多数的, 大部分 的	/ma͡ɪst/
+meistens	通常，一般	/ma͡ɪstens/
+die Menge, -n	量，数量	/diː meŋe/
+der Mensch, -en	人类，人	/deːɐ̯ menʃ/
+merken, merkt, hat gemerkt	察觉, 注意到; 记住	/mɛʁkən/
+die Messe, -n	博览会	/diː mesə/
+das Messer, -	刀	/daːs mesɐ̯/
+die Miete, -n	房租	/diː miːtə/
+mieten, mietet, hat gemietet	租，租用	/miːtən/
+die Milch (Sg.)	奶，牛奶	/diː mɪlχ/
+mindestens	至少	/mɪndestens/
+das Mineralwasser (Sg.)	矿泉水	/daːs mɪnɛʁaːlvaːsɐ̯/
+mit (+ mitbringen/-kommen/-machen/-nehmen/-spielen)	用; 带有; 和…一 起	/mɪt (+ mɪtbʁɪŋen/
+der Mitarbeiter, -	同事；雇员	/deːɐ̯ mɪtaːʁba͡ɪtɐ̯/
+das Mittagessen, -	午饭	/daːs mɪtaːɡesən/
+die Mitte, -n	中间，中心	/diː mɪtə/
+das Mittel, -	方法；药物	/daːs mɪtel/
+die Möbel (Pl.)	家具	/diː møːbel/
+das Mobiltelefon, -e	移动电话	/daːs mɔbɪltelefɔn/
+möchten, möchte, hat gemocht	想要(Modalverb)	/mœçtən/
+die Mode, -n	时髦，风气	/diː mɔdə/
+modern	现代的，时髦的	/mɔdɛʁn/
+mögen, mag, hat gemocht	喜欢	/møːɡən/
+möglich	可能的	/møːklɪç/
+der Moment, -e	瞬间，片刻；时机	/deːɐ̯ mɔment/
+morgen	明天	/mɔʁɡən/
+der Motor, -en	马达，发动机	/deːɐ̯ mɔtɔɐ̯/
+der Motorroller, -	摩托车	/deːɐ̯ mɔtɔʁʁɔlɐ̯/
+müde	疲惫的	/myːdə/
+der Müll (Sg.)	垃圾	/deːɐ̯ myːl/
+der Mund, ¨-er	嘴	/deːɐ̯ mʊnt/
+das Museum, -een	博物馆	/daːs mʊsɔʏ̯m/
+die Musik (Sg.)	音乐	/diː mʊsɪk/
+müssen, muss, musste	必须(Modalverb)	/myːsən/
+die Mütze, -n	帽子，便帽	/diː myːt͡sə/
+nach	向，往；…之后	/naːχ/
+der Nachbar, -n / die Nachbarin,-nen	邻居	/deːɐ̯ naːχbaːɐ̯/
+die Nachricht, -en	消息；<复数> 新闻	/diː naːχʁɪçt/
+nächste, -er, -es         Adj,	下一个的; 最近的	/nɛːçstə/
+die Nähe (Sg.)	附近	/diː nɛːhə/
+der Name, -n	姓名	/deːɐ̯ naːmə/
+nass	湿的	/naːs/
+die Natur (Sg.)	自然	/diː naːtʊɐ̯/
+natürlich	当然，毫无疑问	/naːtyːʁlɪç/
+neben	在/到…旁边	/nebən/
+nebenan	在隔壁，邻近	/nebenaːn/
+neblig	有雾的，模糊的	/neblɪç/
+nehmen, nimmt, hat genommen	拿, 取; 服用; 使用	/nɛːmən/
+nein	不，不是，不行	/na͡ɪn/
+nennen, nennt, hat genannt	称呼；列举	/nenən/
+nervös	紧张的	/nɛʁføːs/
+nett	友好的，亲切的	/net/
+neu	新的	/nɔʏ̯/
+nicht	不，没有	/nɪçt/
+nichts	什么也没有	/nɪçts/
+nie	从未	/niː/
+niemand	没人，无人	/niːmaːnt/
+nirgends	没有一处	/nɪʁɡends/
+noch	仍然，还是	/nɔχ/
+normal	正常的	/nɔʁmaːl/
+die Note, -n	评分，分数	/diː nɔtə/
+notieren, notiert, hat notiert	记下，记录	/nɔtiɛʁən/
+die Notiz, -en	笔记，记录	/diː nɔtɪz/
+notwendig	必要的，必需的	/nɔtvendɪç/
+die Nudel, -n	面条	/diː nʊdel/
+die Nummer, -n	数字	/diː nʊmɐ̯/
+nur	只，仅有	/nʊɐ̯/
+nützlich	有用的	/nyːt͡slɪç/
+oben	上面	/ɔbən/
+das Obst (Sg.)	水果	/daːs ɔbst/
+oder	或者	/ɔdeːɐ̯/
+offen	开着的	/ɔfən/
+öffnen, öffnet, hat geöffnet	打开；开放	/œfnən/
+oft	时常，经常	/ɔft/
+ohne	没有，无	/oːnə/
+das Ohr, -en	耳朵	/daːs oːʁ/
+das Öl, -e	油	/daːs øːl/
+online	在线的; 线上	/ɔnlɪnə/
+die Orange, -n	橙子	/diː ɔʁaːŋe/
+die Ordnung, -en	条理；秩序，纪律	/diː ɔʁdnʊnkʰ/
+organisieren, organisiert, hat organisiert	组织	/ɔʁɡaːnɪsiɛʁən/
+der Ort, -e	地点，地方，场所	/deːɐ̯ ɔʁt/
+das Paar, -e	双，对	/daːs paːɐ̯/
+ein paar	几个，一些	/a͡ɪn paːɐ̯/
+packen, packt, hat gepackt	装入；收拾	/pakən/
+das Paket, -e	包裹	/daːs paːket/
+das Papier, -e	纸；文件	/daːs paːpiɐ̯/
+die Papiere (Pl.)	证件	/diː paːpiɛʁɛː/
+das Parfüm, -s	香水	/daːs paːʁfyːm/
+der Park, -s	公园	/deːɐ̯ paːʁk/
+parken, parkt, hat geparkt	停放	/paːʁkən/
+der Partner, - / die Partnerin, -nen	伙伴，伴侣	/deːɐ̯ paːʁtnɐ̯/
+die Party, -s	派对	/diː paːʁty/
+der Pass, ¨-e	护照	/deːɐ̯ paːs/
+passen, passt, hat gepasst	合适；相称	/paːsən/
+passieren, passiert, ist passiert	发生，出事	/paːsiɛʁən/
+das Passwort, ¨-er	密码	/daːs paːsvɔʁt/
+die Pause, -n	短暂休息; 停顿	/diː pa͡ʊsə/
+die Person, -en	人，个人	/diː pɛʁsɔn/
+das Pferd, -e	马	/daːs pfɛʁt/
+die Pflanze, -n	植物	/diː pflaːnzə/
+die Pizza, -s/-en	比萨饼	/diː pɪzza/
+das Plakat, -e	招贴，海边，广告	/daːs plaːkaːt/
+der Plan, ¨-e	计划；地图	/deːɐ̯ plaːn/
+planen, plant, hat geplant	计划；设计	/plaːnən/
+der Platz, ¨-e	广场；位置；座位	/deːɐ̯ plaːt͡s/
+plötzlich	突然的	/pløːt͡slɪç/
+die Polizei (Sg.)	警察；警局	/diː pɔlɪza͡ɪ/
+die Pommes frites (Pl.)	炸薯条	/diː pɔmɛs fʁɪtɛs/
+die Portion, -en         N. （	饮食的）一份	/diː pɔʁtiɔn/
+die Post (Sg.)	邮局	/diː pɔst/
+das Poster, -	广告画, 招贴, 海报	/daːs pɔstɐ̯/
+die Postkarte, -n	明信片	/diː pɔstkaːʁtə/
+die Postleitzahl, -en	邮编	/diː pɔstla͡ɪt͡saːl/
+das Praktikum, -a	实习	/daːs pʁaːktɪkʊm/
+praktisch	实践的，实际的	/pʁaːktɪʃ/
+die Praxis, -en	诊所	/diː pʁaksɪs/
+der Preis, -e	价格	/deːɐ̯ pʁa͡ɪs/
+preiswert	物美价廉的	/pʁa͡ɪsvɛʁt/
+privat	私人的；私有的	/pʁɪfaːt/
+pro	每	/pʁoː/
+probieren, probiert, hat probiert	试验，尝试	/pʁɔbiɛʁən/
+das Problem, -e	问题，难题	/daːs pʁɔblem/
+das Produkt, -e	产品	/daːs pʁɔdʊkt/
+das Programm, -e	节目；计划；程序	/daːs pʁɔɡʁaːm/
+das Projekt, -e	规划，方案，项目	/daːs pʁojekt/
+der Prospekt, -e	广告, 简介, 说明书	/deːɐ̯ pʁɔspekt/
+prüfen, prüft, hat geprüft	检验；考试	/pʁyːfən/
+der Pullover, -	套头毛衣	/deːɐ̯ pʊlɔfɐ̯/
+pünktlich	准时的	/pyːnktlɪç/
+putzen, putzt, hat geputzt	擦拭，刷洗	/pʊt͡sən/
+die Qualität, -en	品质，质量	/diː kfaːlɪtɛːt/
+das Quiz (Sg.)	知识测验	/daːs kfɪz/
+das Radio, -s	收音机；广播电台	/daːs ʁaːdioː/
+raten, rät, hat geraten	猜测；建议	/ʁaːtən/
+das Rathaus, ¨-er	市政厅	/daːs ʁaːtha͡ʊs/
+das Rätsel, -	谜语；谜团	/daːs ʁɛːtsel/
+rauchen, raucht, hat geraucht	抽，吸，抽烟	/ʁa͡ʊχən/
+der Raum, ¨-e	房间；空间	/deːɐ̯ ʁa͡ʊm/
+rechnen, rechnet, hat gerechnet	计算	/ʁɛːçnən/
+die Rechnung, -en	账单	/diː ʁɛːçnʊnkʰ/
+recht haben, hat recht, hatte recht, hat recht gehabt	正确	/ʁɛːçt haːbən/
+rechts	右边，右方	/ʁɛːçts/
+reden, redet, hat geredet	讲话；交谈	/ʁɛːdən/
+der Regen (Sg.)	雨	/deːɐ̯ ʁɛːɡən/
+regnen, regnet, hat geregnet	下雨	/ʁɛːɡnən/
+reich	富有的	/ʁa͡ɪç/
+der Reifen, -	轮胎	/deːɐ̯ ʁa͡ɪfən/
+die Reihe, -n	行，列，排	/diː ʁa͡ɪhə/
+die Reinigung, -en	清洁	/diː ʁa͡ɪnɪɡʊnkʰ/
+der Reis (Sg.)	稻米	/deːɐ̯ ʁa͡ɪs/
+die Reise, -n	旅行	/diː ʁa͡ɪsə/
+das Reisebüro, -s	旅行社	/daːs ʁa͡ɪsebyːʁoː/
+der Reiseführer, -	旅游指南；导游	/deːɐ̯ ʁa͡ɪsefyːʁɛːɐ̯/
+reisen, reist, ist gereist	旅行	/ʁa͡ɪsən/
+reiten, reitet, ist geritten	骑	/ʁa͡ɪtən/
+renovieren, renoviert, hat renoviert	修缮，修整，修复	/ʁɛːnɔfiɛʁən/
+de Rentner, - / die Rentnerin, -nen	领养老金者, 退休者	/də ʁɛːntnɐ̯/
+die Reparatur, -en	修理，修复	/diː ʁɛːpaːʁaːtʊɐ̯/
+reparieren, repariert, hat repariert	修补，修理，修复	/ʁɛːpaːʁiɛʁən/
+reservieren, reserviert, hat reserviert	预定；保留	/ʁɛːsɛʁfiɛʁən/
+der Rest, -e	剩余，残余；零头	/deːɐ̯ ʁɛːst/
+das Restaurant, -s	餐馆	/daːs ʁɛːsta͡ʊʁaːnt/
+das Rezept, -e	处方；菜谱；诀窍	/daːs ʁɛːzept/
+die Rezeption, en	服务台，前台	/diː ʁɛːzeptiɔn/
+richtig	正确的；真正的	/ʁɪçtɪkʰ/
+riechen, riecht, hat gerochen	闻；散发气味	/ʁiːçən/
+das Rind	牛肉	/daːs ʁɪnt/
+der Ring, -e	戒指	/deːɐ̯ ʁɪnkʰ/
+der Rock, ¨-e	裙子	/deːɐ̯ ʁɔk/
+romantisch	浪漫的	/ʁɔmaːntɪʃ/
+die Rose, -n	玫瑰；月季；蔷薇	/diː ʁɔsə/
+der Rücken, -	背，脊	/deːɐ̯ ʁyːkən/
+der Rucksack, ¨-e	背包	/deːɐ̯ ʁʊksak/
+rufen, ruft, hat gerufen	叫，喊，呼唤	/ʁʊfən/
+die Ruhe (Sg.)	安静；平静；休息	/diː ʁʊə/
+ruhig	安静的，清静的	/ʁʊɪç/
+rund	圆形的	/ʁʊnt/
+der Rundgang, ¨-e	游览	/deːɐ̯ ʁʊndɡaːnkʰ/
+die Sache, -n	东西，物品	/diː zaːχə/
+der Saft, ¨-e	果汁	/deːɐ̯ zaːft/
+sagen, sagt, hat gesagt	说；告诉	/zaːɡən/
+der Salat, -e	沙拉	/deːɐ̯ zaːlaːt/
+das Salz, -e	盐	/daːs zaːlz/
+sammeln, sammelt, hat gesammelt	收集	/zaːmeln/
+der Satz, ¨-e	句子	/deːɐ̯ zaːt͡s/
+sauber	干净的，整洁的	/za͡ʊbɐ̯/
+sauer	酸的；恼火的	/za͡ʊɐ̯/
+schade	遗憾的，可惜的	/ʃaːdə/
+schädlich	有害的	/ʃɛːdlɪç/
+schaffen, schafft, hat geschafft	完成	/ʃaːfən/
+der Schalter, -         N. (	服务) 窗口	/deːɐ̯ ʃaːltɐ̯/
+scharf	辣的；锋利的	/ʃaːʁf/
+scheinen, scheint, hat geschienen	发光，照耀	/ʃa͡ɪnən/
+schenken, schenkt, hat geschenkt	赠送	/ʃenkən/
+die Schere, -n	剪刀	/diː ʃɛʁɛː/
+schicken, schickt, hat geschickt	邮寄，寄送	/ʃɪkən/
+das Schiff, -e	船，轮船	/daːs ʃɪf/
+das Schild, -er	牌子；盾牌	/daːs ʃɪlt/
+schimpfen, schimpft, hat geschimpft	谩骂，数落	/ʃɪmpfən/
+der Schirm	伞	/deːɐ̯ ʃɪʁm/
+schlafen, schläft, hat geschlafen	睡觉	/ʃlaːfən/
+das Schlafzimmer, -	卧室	/daːs ʃlaːfzɪmɐ̯/
+schlecht	差的，糟糕的	/ʃleçt/
+schließen, schließt, hat geschlossen	关上	/ʃliːsən/
+schlimm	恶劣的，严重的	/ʃlɪm/
+das Schloss, ¨-er	门锁；宫殿	/daːs ʃlɔs/
+der Schluss, ¨-e	结束；结论	/deːɐ̯ ʃlʊs/
+der Schlüssel, -	钥匙	/deːɐ̯ ʃlyːsel/
+schmecken, schmeckt, hat geschmeckt	尝起来; 合口味	/ʃmekən/
+der Schmerz, -en	疼痛	/deːɐ̯ ʃmɛʁz/
+schmutzig	肮脏的	/ʃmʊt͡sɪç/
+der Schnee (Sg.)	雪	/deːɐ̯ ʃneː/
+schneiden (sich), schneidet, hat geschnitten	切割；剪裁	/ʃna͡ɪdən/
+schneien, schneit, hat geschneit	下雪	/ʃna͡ɪən/
+schnell	快的	/ʃnel/
+die Schokolade (Sg.)	巧克力	/diː ʃɔkɔlaːdə/
+schon	已经	/ʃɔn/
+schön	美丽的	/ʃœn/
+der Schrank, ¨-e	柜子	/deːɐ̯ ʃʁaːŋk/
+schrecklich	可怕的	/ʃʁɛːklɪç/
+schreiben, schreibt, hat geschrieben	写, 写作; 开证明	/ʃʁa͡ɪbən/
+schriftlich	书面的，文字的	/ʃʁɪftlɪç/
+der Schuh, -e	鞋子	/deːɐ̯ ʃʊ/
+die Schule, -n         N. （	中、小）学校	/diː ʃʊlə/
+der Schüler, - / die Schülerin, -nen       N. （	中、小）学生	/deːɐ̯ ʃyːlɐ̯/
+schwach	弱的	/ʃvaːχ/
+schwanger	怀孕的	/ʃvaːŋɐ̯/
+das Schwein, -e	猪	/daːs ʃva͡ɪn/
+schwer	重的；困难的	/ʃvɐ̯/
+schwierig	困难的；难弄的	/ʃviɛʁɪç/
+das Schwimmbad, ¨-er	游泳馆；浴场	/daːs ʃvɪmbaːt/
+schwimmen, schwimmt, ist geschwommen	游泳	/ʃvɪmən/
+der See, -n	湖，湖泊	/deːɐ̯ zeː/
+die See (Sg)	海，海洋	/diː zeː/
+sehen, sieht, hat gesehen	看见	/zɛːən/
+die Sehenswürdigkeit, -en	名胜古迹, 游览景点	/diː zɛːensvyːʁdɪɡka͡ɪt/
+sehr	非常，很	/zɛːɐ̯/
+die Seife, -n	肥皂	/diː za͡ɪfə/
+sein, ist, war, ist gewesen	是	/za͡ɪn/
+an sein / aus sein            （	灯）开着/关着	/ʔaːn za͡ɪn/
+auf sein	打开着，开放着	/ʔa͡ʊf za͡ɪn/
+weg sein	离开	/vekʰ za͡ɪn/
+zu sein          （	门）关着	/t͡su za͡ɪn （/
+seit	自从	/za͡ɪt/
+die Seite, -n	页；边; 方面，角度	/diː za͡ɪtə/
+selbst	自己，本身	/zelbst/
+die Sendung, -en        N. （	播放的）节目	/diː zendʊnkʰ/
+der Service (Sg.)	服务	/deːɐ̯ zɛʁficə/
+setzen (sich), setzt, hat gesetzt	坐下	/zet͡sən/
+sicher	安全的；确定的	/zɪçɐ̯/
+singen, singt, hat gesungen	唱歌	/zɪŋen/
+die Situation, -en	情况；形势	/diː zɪtʊaːtiɔn/
+sitzen, sitzt, hat/ist gesessen	坐（着）	/zɪt͡sən/
+der Ski, -, -er	滑雪板	/deːɐ̯ ski/
+so	这么，这样	/zoː/
+das Sofa, -s	沙发	/daːs zɔfa/
+sofort	马上，立刻	/zɔfɔʁt/
+sogar	居然；甚至	/zɔɡaːɐ̯/
+sollen, soll, sollte	应该(Modalverb)	/zɔlən/
+die Sonne, -n	太阳	/diː zɔnə/
+sonnig	阳光灿烂的	/zɔnɪç/
+sonst	此外；否则	/zɔnst/
+spannend	紧张的	/ʃpaːnent/
+sparen, spart, hat gespart	积攒；节省	/ʃpaːʁən/
+der Spaß (Sg.)	乐趣	/deːɐ̯ ʃpas/
+spät	晚的，迟的	/ʃpɛːt/
+später	以后，将来	/ʃpɛːtɐ̯/
+spazieren gehen, geht spazieren, ist spazieren gegangen	散步	/ʃpaːziɛʁən ɡɛːən/
+der Spaziergang, ¨-e	步行，漫步	/deːɐ̯ ʃpaːziɛʁɡaːnkʰ/
+speichern, speichert, hat gespeichert	存放，储藏	/ʃpa͡ɪçɛʁn/
+die Speisekarte, -n	菜单	/diː ʃpa͡ɪsekaːʁtə/
+das Spiel, -e	游戏	/daːs ʃpiːl/
+spielen, spielt, hat gespielt	玩耍，做游戏	/ʃpiːlən/
+der Sport (Sg.)	体育，运动	/deːɐ̯ ʃpɔʁt/
+sportlich	体育的	/ʃpɔʁtlɪç/
+der Sportplatz, ¨-e	运动场	/deːɐ̯ ʃpɔʁtplaːt͡s/
+die Sprache, -n	语言	/diː ʃpʁaːχə/
+sprechen, spricht, hat gesprochen	讲话，发言	/ʃpʁɛːçən/
+die Sprechstunde, -n	门诊时间; 接待时间	/diː ʃpʁɛːçstʊndə/
+die Stadt, ¨-e	城市	/diː ʃtaːdt/
+der Stadtplan, ¨-e	城市地图	/deːɐ̯ ʃtaːdtplaːn/
+der Star, -s	明星	/deːɐ̯ ʃtaːɐ̯/
+stark	强的	/ʃtaːʁk/
+stattfinden, findet statt, hat stattgefunden	举行，召开	/ʃtaːtfɪndən/
+stehen, steht, hat/ist gestanden	站，立；位于	/ʃtɛːən/
+die Stelle, -n	职位；地点	/diː ʃtelə/
+stellen, stellt, hat gestellt	放，摆放	/ʃtelən/
+sterben, stirbt, ist gestorben	死亡	/ʃtɛʁbən/
+der Stiefel, -	靴子	/deːɐ̯ ʃtiːfel/
+der Stift, -e	笔	/deːɐ̯ ʃtɪft/
+das Stipendium, -en	奖学金，助学金	/daːs ʃtɪpendiʊm/
+der Stock, ¨-e	楼层	/deːɐ̯ ʃtɔk/
+das Stockwerk, -e	楼层	/daːs ʃtɔkvɛʁk/
+stören, stört, hat gestört	打扰	/ʃtøːʁən/
+der Strand, ¨-e	海滩，沙滩	/deːɐ̯ ʃtʁaːnt/
+die Straße, -n	街道	/diː ʃtʁasə/
+die Straßenbahn, -en	有轨电车	/diː ʃtʁasenbaːn/
+streiten (sich), streitet, hat gestritten	争吵	/ʃtʁa͡ɪtən/
+streng	严格的，严厉的	/ʃtʁɛːnkʰ/
+der Stress (Sg.)	压力	/deːɐ̯ ʃtʁɛːs/
+stressig	紧张的	/ʃtʁɛːsɪç/
+das Stück, -e	块, 只; 剧目, 曲目	/daːs ʃtyːk/
+der Student, -en / die Studentin, -nen	大学生	/deːɐ̯ ʃtʊdent/
+studieren, studiert, hat studiert	学习，攻读	/ʃtʊdiɛʁən/
+das Studium (Sg.)	学业	/daːs ʃtʊdiʊm/
+der Stuhl, ¨-e	椅子	/deːɐ̯ ʃtʊl/
+suchen, sucht, hat gesucht	寻找	/zʊχən/
+super	超一流的	/zʊpɐ̯/
+der Supermarkt, ¨-e	超市	/deːɐ̯ zʊpɛʁmaːʁkt/
+die Suppe, -n	汤	/diː zʊpə/
+surfen, surft, hat/ist gesurft	冲浪	/zʊʁfən/
+süß	甜的	/zyːs/
+die Süßigkeiten (Pl.)	甜食	/diː zyːsɪɡka͡ɪtən/
+sympathisch	使人产生好感的	/zɪmpaːthɪʃ/
+das Tablet, -s	平板电脑	/daːs taːblet/
+die Tablette, -n	药片	/diː taːbletə/
+die Tafel, -n	板，黑板；图表	/diː taːfel/
+tanzen, tanzt, hat getanzt	跳舞	/taːnzən/
+die Tasche, -n	提包，口袋	/diː taːʃə/
+das Taschengeld (Sg.)	零钱	/daːs taːʃeŋelt/
+die Tasse, -n         N. （	瓷）杯	/diː taːsə/
+(aus)tauschen, tauscht (aus), hat (aus)getauscht	交换	/ta͡ʊʃən/
+das Taxi, -s	出租车	/daːs taksi/
+das Team, -s	小组，运动队	/daːs teaːm/
+der Tee, -s	茶	/deːɐ̯ teː/
+teilen, teilt, hat geteilt	分，分配	/ta͡ɪlən/
+teilnehmen, nimmt teil, hat teilgenommen	参加	/ta͡ɪlnɛːmən/
+das Telefon, -e	电话	/daːs telefɔn/
+telefonieren, telefoniert, hat telefoniert	打电话	/telefɔniɛʁən/
+der Teller, -	盘子	/deːɐ̯ telɐ̯/
+das Tennis (Sg.)	网球	/daːs tenɪs/
+der Termin, -e	期限；预约，约会	/deːɐ̯ tɛʁmɪn/
+teuer	昂贵的	/tɔʏ̯ɐ̯/
+das Theater, -	剧院	/daːs theaːtɐ̯/
+das Thema, -en	主题	/daːs thema/
+das Ticket, -s	票	/daːs tɪket/
+tief	深的，低的	/tiːf/
+das Tier, -e	动物	/daːs tiɐ̯/
+der Tipp, -s	建议，诀窍；提示	/deːɐ̯ tɪp/
+der Tisch, -e	桌子	/deːɐ̯ tɪʃ/
+der Titel, -	标题；头衔	/deːɐ̯ tɪtel/
+die Toilette, -n	厕所	/diː toɪletə/
+toll	极棒的	/tɔl/
+die Tomate, -n	西红柿，番茄	/diː tɔmaːtə/
+der Topf, ¨-e	锅	/deːɐ̯ tɔpf/
+die Torte, -n         N. （	圆形）大蛋糕	/diː tɔʁtə/
+tot	死了的	/tɔt/
+total	全部的，所有的	/tɔtaːl/
+die Tour, -en	郊游，观光	/diː toʊɐ̯/
+der Tourist, -en / die Touristin, -nen	游客	/deːɐ̯ toʊʁɪst/
+tragen, trägt, hat getragen	提，携带；穿戴	/tʁaːɡən/
+trainieren, trainiert, hat trainiert	训练，锻炼	/tʁaɪniɛʁən/
+das Training, -s	训练，锻炼	/daːs tʁaɪnɪnkʰ/
+der Traum, ¨-e	梦	/deːɐ̯ tʁa͡ʊm/
+träumen, träumt, hat geträumt	做梦，梦见	/tʁɔ͡ʏmən/
+traurig	悲伤的，痛苦的	/tʁa͡ʊʁɪç/
+treffen (sich), trifft, hat getroffen	遇见, 碰面	/tʁɛːfən/
+die Treppe, -n	楼梯，阶梯	/diː tʁɛːpə/
+trinken, trinkt, hat getrunken	喝，饮	/tʁɪnkən/
+trocken	干的	/tʁɔkən/
+tschüs          Inkj.	再见，回见	/tʃyːs ɪnkj/
+das T-Shirt, -s         N. T	恤衫	/daːs t-shɪʁt/
+tun, tat, hat getan	做，干，办	/tʊn/
+die Tür, -en	门	/diː tyːɐ̯/
+typisch	典型的	/tɪpɪʃ/
+üben, übt, hat geübt	练习	/yːbən/
+über	在/到…上方； 穿过；超出	/yːbɐ̯/
+überall	到处	/yːbɛʁaːl/
+übermorgen	后天	/yːbɛʁmɔʁɡən/
+übernachten,	过夜	/yːbɛʁnaːχtən/
+übersetzen, übersetzt, hat übersetzt	翻译	/yːbɛʁset͡sən/
+die Übersetzung, -en	译文	/diː yːbɛʁset͡sʊnkʰ/
+überweisen, überweist, hat überwiesen	汇（款）	/yːbɛʁva͡ɪsən/
+die Uhr, -en	钟，表；小时数	/diː ʊʁ/
+um	围绕；在…时	/ʊm/
+umsteigen, steigt um, ist umgestiegen	换乘	/ʊmsta͡ɪɡən/
+umziehen, zieht um, ist umgezogen	搬家，迁居	/ʊmziɛːən/
+sich umziehen, zieht sich um, zog sich um, hat sich umgezogen	给…换衣	/zɪç ʊmziɛːən/
+der Umzug, ¨-e	搬家，迁居	/deːɐ̯ ʊmzʊkʰ/
+unbedingt	无论如何	/ʊnbedɪŋt/
+und	和，与	/ʊnt/
+der Unfall, ¨-e	事故	/deːɐ̯ ʊnfaːl/
+die Universität, -en	大学	/diː ʊnɪfɛʁsɪtɛːt/
+unten	下面，底下	/ʊntən/
+unter	在/到…下面	/ʊntɐ̯/
+unterhalten (sich), unterhält, hat unterhalten	谈话，聊天	/ʊntɛʁhaːltən/
+die Unterkunft, ¨-e	住处	/diː ʊntɛʁkʊnft/
+unternehmen, unternimmt, hat unternommen	开始进行，从事	/ʊntɛʁnɛːmən/
+der Unterricht (Sg.)	课，课时	/deːɐ̯ ʊntɛʁʁɪçt/
+der Unterschied, -e	区别	/deːɐ̯ ʊntɛʁʃiːt/
+unterschreiben, unterschreibt, hat unterschrieben	签名	/ʊntɛʁʃʁa͡ɪbən/
+die Unterschrift,-en	签名	/diː ʊntɛʁʃʁɪft/
+untersuchen, untersucht,  hat untersucht	检查*（身体）	/ʊntɛʁsʊχən/
+unterwegs sein, ist unterwegs, war unterwegs, ist unterwegs gewesen	路上，途中	/ʊntɛʁveɡs za͡ɪn/
+der Urlaub, -e	假期，假日	/deːɐ̯ ʊʁla͡ʊpʰ/
+verabredet sein,  ist verabredet, war verabredet, ist verabredet gewesen	约定	/fɛʁaːbʁɛːdet za͡ɪn/
+die Veranstaltung, -en	活动	/diː fɛʁaːnstaːltʊnkʰ/
+verbieten / verboten sein	禁止	/fɛʁbiːtən/
+verdienen, verdient, hat verdient	挣得，赚得	/fɛʁdiːnən/
+der Verein, -e	协会，社团	/deːɐ̯ fɛʁa͡ɪn/
+vereinbaren, vereinbart, hat vereinbart	说定，约定	/fɛʁa͡ɪnbaːʁən/
+vergessen, vergisst, hat vergessen	忘记	/fɛʁɡesən/
+vergleichen, vergleicht, hat verglichen	比较	/fɛʁkla͡ɪçən/
+verkaufen, verkauft, hat verkauft	卖，出售	/fɛʁka͡ʊfən/
+der Verkehr (Sg.)	交通，运输	/deːɐ̯ fɛʁkɛːɐ̯/
+das Verkehrsmittel, -	交通工具	/daːs fɛʁkɛːʁsmɪtel/
+verletzen (sich),  verletzt, hat verletzt	伤害；受伤	/fɛʁlet͡sən/
+verlieben (sich),  verliebt, hat verliebt      Ref.	爱上，热恋	/fɛʁliːbən/
+verlieren, verliert, hat verloren	遗失，丢失	/fɛʁliɛʁən/
+vermieten, vermietet, hat vermietet	出租	/fɛʁmiːtən/
+der Vermieter, - / die Vermieterin, -nen	房东，业主	/deːɐ̯ fɛʁmiːtɐ̯/
+verpassen, verpasst, hat verpasst	错过	/fɛʁpaːsən/
+verreisen, verreist, ist verreist	出门，出差	/fɛʁʁa͡ɪsən/
+verschieben, verschiebt, hat verschoben	移动；推迟	/fɛʁʃiːbən/
+verschieden	不同的	/fɛʁʃiːdən/
+die Verspätung,-en	迟到；延误	/diː fɛʁspɛːtʊnkʰ/
+verstehen, versteht, hat verstanden	明白，懂得	/fɛʁstɛːən/
+versuchen, versucht, hat versucht	试图，力图	/fɛʁsʊχən/
+der Vertrag, ¨-e	合同，契约	/deːɐ̯ fɛʁtʁaːkʰ/
+viel, e	许多	/fiːl/
+vielleicht	可能，或许	/fiːla͡ɪçt/
+der Vogel, ¨-	鸟	/deːɐ̯ fɔɡel/
+voll	满的	/fɔl/
+der Volleyball, ¨-e	排球	/deːɐ̯ fɔleɪbaːl/
+von	从…来；所属	/fɔn/
+vor	在/到…前面	/fɔɐ̯/
+vorbei	经过；过去	/fɔʁba͡ɪ/
+vorbereiten, bereitet vor, hat vorbereitet	准备	/fɔʁbɛʁa͡ɪtən/
+vorher	早先，以前	/fɔʁhɐ̯/
+vorn(e)	从/朝前面; 在前面	/fɔʁn/
+der Vorname, -n	名	/deːɐ̯ fɔʁnaːmə/
+der Vorschlag, ¨-e (haben/machen)	提议，建议	/deːɐ̯ fɔʁʃlaːkʰ/
+vorsichtig	小心的，谨慎的	/fɔʁsɪçtɪkʰ/
+vorstellen (sich), stellt vor, hat vorgestellt     Vt. （	自我）介绍	/fɔʁstelən/
+vorwärts	向前	/fɔʁvɛːʁts/
+wach	醒着的	/vaːχ/
+der Wagen, –	车，车辆，车厢	/deːɐ̯ vaːɡən/
+wählen, wählt, hat gewählt	选择，挑选	/vɛːhlən/
+wahr	真实的	/vaːɐ̯/
+wahrscheinlich	大概的，可能的	/vaːʁʃa͡ɪnlɪç/
+der Wald, ¨-er	森林，树林	/deːɐ̯ vaːlt/
+wandern, wandert, ist gewandert	徒步旅行，漫游	/vaːndɛʁn/
+wann	何时	/vaːn/
+warm	暖的	/vaːʁm/
+warten, wartet, hat gewartet	等候，等待	/vaːʁtən/
+warum	为何	/vaːʁʊm/
+was	什么	/vaːs/
+die Wäsche, -n	衣物	/diː vɛːʃə/
+waschen (sich), wäscht, hat gewaschen	洗， 洗涤	/vaːʃən/
+das Wasser (Sg.)	水	/daːs vaːsɐ̯/
+die Webseite, -n	网页	/diː vebsa͡ɪtə/
+wechseln, wechselt, hat gewechselt	更换；兑换	/veçseln/
+wecken, weckt, hat geweckt	唤醒，叫醒	/vekən/
+weg/weg- (wegbringen/ -fahren/-gehen/-laufen/-machen/-nehmen/-werfen)	消失，离去	/vekʰ/
+der Weg, -e	路，道路	/deːɐ̯ vekʰ/
+wegen	因为，由于	/veɡən/
+wehtun, tut weh, hat wehgetan	伤害，使伤心	/vɛːtʊn/
+weiblich	女性的；雌性的	/va͡ɪblɪç/
+weich	软的	/va͡ɪç/
+weil	因为	/va͡ɪl/
+der Wein, -e	葡萄酒	/deːɐ̯ va͡ɪn/
+weinen, weint, hat geweint	哭，流泪	/va͡ɪnən/
+weit	远的	/va͡ɪt/
+weiter  (z. B. weiter-machen/-helfen)	继续地，接下去	/va͡ɪtɐ̯ (s. pʰ. va͡ɪtɐ̯-maːχən/
+welcher, -e, -s	哪个，哪些	/velχɐ̯/
+die Welt, -en	世界	/diː velt/
+wenig, -e	少量	/venɪç/
+wenigstens	起码，至少	/venɪɡstens/
+wenn	如果；当…时	/ven/
+wer (wen, wem)	谁	/vɐ̯/
+werden, wird, ist geworden	变得；成为	/vɛʁdən/
+die Werkstatt, ¨-en	车间，手工作坊	/diː vɛʁkstaːt/
+der Wettbewerb, -e	比赛	/deːɐ̯ vetbevɛʁpʰ/
+das Wetter (Sg.)	天气	/daːs vetɐ̯/
+wichtig	重要的, 有影响的	/vɪçtɪkʰ/
+wie	如何, 怎样; 多么	/viː/
+Konj.	如同，像…一样	/kɔnj/
+wie viel, -e	多少	/viː fiːl/
+wieder	再，又	/viːdeːɐ̯/
+wiederholen, wiederholt, hat wiederholt	重复；复习	/viːdɛʁhɔlən/
+das Wiederhören, -	再见（打电话时）	/daːs viːdɛʁhøːʁən/
+das Wiedersehen, -	再见	/daːs viːdɛʁsɛːən/
+willkommen	受欢迎的	/vɪlkɔmən/
+der Wind, -e	风	/deːɐ̯ vɪnt/
+windig	有风的	/vɪndɪç/
+wirklich	真实的	/vɪʁklɪç/
+wissen, weiß, hat gewusst	知道，了解	/vɪsən/
+der Witz, -e	笑话	/deːɐ̯ vɪt͡s/
+witzig	幽默的，风趣的	/vɪt͡sɪç/
+wo	哪里	/voː/
+woher	从哪里来	/voːɐ̯/
+wohin	去哪儿	/voːɪn/
+wohnen, wohnt,  hat gewohnt	住，居住	/voːnən/
+die Wohnung, -en	住宅，寓所	/diː voːnʊnkʰ/
+das Wohnzimmer, -	起居室，客厅	/daːs voːnzɪmɐ̯/
+wollen, will, wollte, hat gewollt (hat wollen als Modalverb)	想，愿意，打算	/vɔlən/
+der Workshop, -s	培训班	/deːɐ̯ vɔʁkshɔp/
+das Wort, ¨-er	词，单词	/daːs vɔʁt/
+wunderbar	神奇的；美妙的	/vʊndɛʁbaːɐ̯/
+der Wunsch, ¨-e	愿望	/deːɐ̯ vʊnʃ/
+wünschen	希望得到	/vyːnʃən/
+die Wurst, ¨-e	香肠	/diː vʊʁst/
+die Zahl, -en	数，数目，数字	/diː zaːl/
+zahlen, zahlt, hat gezahlt	支付	/zaːlən/
+der Zahn, ¨-e	牙齿	/deːɐ̯ zaːn/
+zeichnen, zeichnet, hat gezeichnet	绘制，作画	/za͡ɪçnən/
+zeigen, zeigt, hat gezeigt	出示；指明	/za͡ɪɡən/
+die Zeit, -en	时间	/diː za͡ɪt/
+die Zeitschrift, -en	杂志	/diː za͡ɪtʃʁɪft/
+die Zeitung, -en	报纸	/diː za͡ɪtʊnkʰ/
+das Zelt, -e	帐篷	/daːs zelt/
+das Zentrum, -en	中心	/daːs zentʁʊm/
+der Zettel, -	纸条，便签	/deːɐ̯ zetel/
+das Zeugnis, -se	成绩单；证书	/daːs zɔʏ̯ɡnɪs/
+(an-)/(aus)ziehen, zieht (an/aus), hat/ist (an/aus)gezogen	穿上/脱下	/ziɛːən/
+das Ziel, -e	终点，目标	/daːs ziːl/
+das Zimmer, -	房间	/daːs zɪmɐ̯/
+der Zirkus, -se	马戏团；马戏表演	/deːɐ̯ zɪʁkʊs/
+die Zitrone, -n	柠檬	/diː zɪtʁɔnə/
+der Zoo, -s	动物园	/deːɐ̯ zoː/
+zu	去往;以,由;在,当	/t͡su/
+der Zucker (Sg.)	糖	/deːɐ̯ zʊkɐ̯/
+zuerst	首先	/zʊɛʁst/
+zufrieden	满意的	/zʊfʁiːdən/
+der Zug, ¨-e	火车	/deːɐ̯ zʊkʰ/
+zuhören, hört zu, hat zugehört	仔细听，倾听	/zʊøːʁən/
+zuletzt	最后	/zʊlet͡st/
+zum Beispiel	例如	/zʊm ba͡ɪspiːl/
+zumachen, macht zu, hat zugemacht	关上，合上	/zʊmaːχən/
+zurück	回去	/zʊʁyːk/
+zurück- (fahren, geben, gehen, kommen, laufen)	构成动词，重读可分	/zʊʁyːk-/
+zusammen	一起	/zʊsaːmən/
+zwischen	在/到…之间	/zvɪʃən/
